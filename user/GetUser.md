@@ -1,0 +1,118 @@
+# Get User
+
+Allows to get an User.
+
+
+## Request
+
+**URLs**:
+
+`/v1/user/me`
+
+`/v1/user/{userId}`
+
+**Method**: `GET`
+
+**Query Parameters**: None
+
+**Headers**:
+
+`Accept: application/json`
+
+## ✅ Success Response
+
+**Code**: `200 OK`
+
+**Headers**:
+
+`Authorization: Bearer {accessToken}`
+
+`Content-Type: application/json`
+
+**Content**:
+
+| Field |   Type  | Description | Condition |
+| --- | --- | --- | --- |
+| id | string | Unique User Identifier. | Always |
+| oauthType | string | OAuth type. | Only if requester is the same as target User, and logged in via OAuth. |
+| oauthId | string | OAuth Identifier. | Only if requester is the same as target User, and logged in via OAuth. |
+| firstName | string | User first name. | Only if available |
+| lastName | string | User last name. | Only if available |
+| nickname | string | User nickname. | Only if available |
+| pictureUrl | string | Valid URL of image file. | Only if available |
+| role | string | User role. | Only if available |
+| genres | string list | List of User genres. | Only if available |
+| email | string | Valid email address. | Only if requester is the same as target User |
+
+**Content example**:
+
+```json
+{
+    "id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
+    "oauthType": "Facebook",
+    "oauthId": "10234453819462801",
+    "firstName": "John",
+    "lastName": "Doe",
+    "nickname": "Johnny"
+    "pictureUrl": "https://somewebsite/john-doe.png",
+    "role": "Producer",
+    "genres": ["Pop", "Hip Hop", "R&B"],
+    "email": "john.doe@gmail.com"
+}
+```
+## ❌ Error Responses
+
+### 1. Unauthorized
+
+**Code**: `401 UNAUTHORIZED`
+
+**Condition**: If `{accessToken}` is invalid or expired.
+
+### 2. Not Found
+
+**Code**: `404 NOT FOUND`
+
+**Condition**: If the specified User is not found.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 404,
+    "description": "Not Found",
+    "cause": "Entity UserEntity, id=d0907e3d-a9a7-43b1-93dc-f3b0ee929021 not found in the database"
+}
+```
+### 3. Unprocessable Entity
+
+**Code**: `422 UNPROCESSABLE ENTITY`
+
+**Condition**: If {userId} is malformed.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 422,
+    "description": "Unprocessable Entity",
+    "cause": "Invalid UUID string: 123456789"
+}
+```
+
+## See Also
+
+[Put User (Add New User)](PutUser)
+
+[Patch User (Update User)](PatchUser)
+
+[Delete User](DeleteUser)
+
+[Put User Password (Reset Password)](PutUserPassword)

@@ -1,0 +1,115 @@
+# Put User Password
+
+Allows to put (reset) the User password.
+
+
+## Request
+
+**URL**: `/v1/user/password`
+
+**Method**: `PUT`
+
+**Query Parameters**: None
+
+**Headers**:
+
+`Content-Type: application/json`
+
+`Accept: application/json`
+
+**Content**:
+
+| Field |   Type  | Description | Requirement Type |
+| --- | --- | --- | --- |
+| email | string | Valid email address. | Required |
+| newPassword | string | Plaintext password. | Required |
+| confirmPassword | string | Plaintext password confirmation. | Required |
+| authCode | string | 2FA Code. | Required |
+
+**Content example**:
+
+```json
+{
+    "email": "john.doe@gmail.com",
+    "newPassword": "abc1@23",
+    "confirmPassword": "abc@123",
+    "authCode": "123456"
+}
+```
+
+## ✅ Success Response
+
+**Code**: `204 NO CONTENT`
+
+**Headers**: None
+
+## ❌ Error Responses
+
+### 1. Bad Request
+
+**Code**: `400 BAD REQUEST`
+
+**Condition**: If a mandatory content field is missing.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 400,
+    "description": "Bad Request",
+    "cause": "Missing email"
+}
+```
+
+### 2. Forbidden
+
+**Code**: `403 FORBIDDEN`
+
+**Condition**: If 2FA failed because `authCode` is invalid.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 403,
+    "description": "Forbidden",
+    "cause": "2FA failed"
+}
+```
+
+### 3. Unprocessable Enity
+
+**Code**: `422 UNPROCESSABLE ENTITY`
+
+**Condition**: If a content field is malformed or invalid.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 422,
+    "description": "Unprocessable Entity",
+    "cause": "Invalid email: john.doe!gmail.com"
+}
+```
+## See Also
+
+[Put User (Add New User)](PutUser)
+
+[Patch User (Update User)](PatchUser)
+
+[Get User](GetUser)
+
+[Delete User](DeleteUser)
