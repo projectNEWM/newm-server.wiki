@@ -1,21 +1,31 @@
-# Put User
+# Patch User
 
-Allows to add new User.
+Allows to update an existing User. Only allowed if the requestor is the same as the target User.
 
 
 ## Request
 
-**URL**: `/v1/user`
+**URLs**: 
 
-**Method**: `PUT`
+`/v1/users/me`
+
+`/v1/users/{userId}`
+
+**Method**: `PATCH`
+
+**Path Parameters**:
+
+| Parameter |   Type  | Description |
+| --- | --- | --- |
+| userId | string | UUID of the User to update (notice that only requester ID is allowed). |
 
 **Query Parameters**: None
 
 **Headers**:
 
-`Content-Type: application/json`
+`Authorization: Bearer {accessToken}`
 
-`Accept: application/json`
+`Content-Type: application/json`
 
 **Content**:
 
@@ -27,10 +37,10 @@ Allows to add new User.
 | pictureUrl | string | Valid URL of image file. | Optional |
 | role | string | User role. | Optional |
 | genres | string list | List of User genres. | Optional |
-| email | string | Valid email address. | Required |
-| newPassword | string | Plaintext password. | Required |
-| confirmPassword | string | Plaintext password confirmation. | Required |
-| authCode | string | 2FA Code. | Required |
+| email | string | Valid email address. | Optional |
+| newPassword | string | Plaintext password. | Optional |
+| confirmPassword | string | Plaintext password confirmation. | Required ony if `newPassword` specified. |
+| authCode | string | 2FA Code. | Required only if `email` specified. |
 
 **Content example**:
 
@@ -73,15 +83,21 @@ Allows to add new User.
 {
     "code": 400,
     "description": "Bad Request",
-    "cause": "Missing email"
+    "cause": "Missing authCode"
 }
 ```
 
-### 2. Forbidden
+### 2. Unauthorized
+
+**Code**: `401 UNAUTHORIZED`
+
+**Condition**: If `{accessToken}` is invalid or expired.
+
+### 3. Forbidden
 
 **Code**: `403 FORBIDDEN`
 
-**Condition**: If 2FA failed because `authCode` is invalid.
+**Condition**: If 2FA failed because `authCode` is invalid or if requestor is not the same as target User.
 
 **Headers**:
 
@@ -97,7 +113,7 @@ Allows to add new User.
 }
 ```
 
-### 3. Conflict
+### 4. Conflict
 
 **Code**: `409 CONFLICT`
 
@@ -117,7 +133,7 @@ Allows to add new User.
 }
 ```
 
-### 4. Unprocessable Entity
+### 5. Unprocessable Entity
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
@@ -138,7 +154,7 @@ Allows to add new User.
 ```
 ## See Also
 
-[Patch User (Update User)](PatchUser)
+[Put User (Add New User)](PutUser)
 
 [Get User](GetUser)
 

@@ -5,17 +5,17 @@ Allows to put (reset) the User password.
 
 ## Request
 
-**URL**: `/v1/user/password`
+**URL**: `/v1/users/password`
 
 **Method**: `PUT`
+
+**Path Parameters**: None
 
 **Query Parameters**: None
 
 **Headers**:
 
 `Content-Type: application/json`
-
-`Accept: application/json`
 
 **Content**:
 
@@ -31,7 +31,7 @@ Allows to put (reset) the User password.
 ```json
 {
     "email": "john.doe@gmail.com",
-    "newPassword": "abc1@23",
+    "newPassword": "abc@123",
     "confirmPassword": "abc@123",
     "authCode": "123456"
 }

@@ -9,6 +9,8 @@ Allows to decode the JWT access token. This API is intended for debugging purpos
 
 **Method**: `GET`
 
+**Path Parameters**: None
+
 **Query Parameters**: None
 
 **Headers**:
@@ -30,10 +32,10 @@ Allows to decode the JWT access token. This API is intended for debugging purpos
 
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
-| id | string | Unique token identifier. | Always |
+| id | string | UUID of the token. | Always |
 | issuer | string | Token issuer - always `https://projectnewm.io`. | Always |
 | audience | string | Token audience - always `[newm-server-users]`. | Always |
-| subject | string | Unique user identifier. | Always |
+| subject | string | UUID of the User. | Always |
 | expiresAt | string | Token expiration date and time. | Always |
 
 **Content example**:

@@ -7,11 +7,18 @@ Allows to get an User.
 
 **URLs**:
 
-`/v1/user/me`
+`/v1/users/me`
 
-`/v1/user/{userId}`
+`/v1/users/{userId}`
 
 **Method**: `GET`
+
+**Path Parameters**:
+
+| Parameter |   Type  | Description |
+| --- | --- | --- |
+| userId | string | UUID of the User to retrieve. |
+
 
 **Query Parameters**: None
 
@@ -33,7 +40,7 @@ Allows to get an User.
 
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
-| id | string | Unique User Identifier. | Always |
+| id | string | UUID of the User. | Always |
 | oauthType | string | OAuth type. | Only if requester is the same as target User, and logged in via OAuth. |
 | oauthId | string | OAuth Identifier. | Only if requester is the same as target User, and logged in via OAuth. |
 | firstName | string | User first name. | Only if available |
@@ -91,7 +98,7 @@ Allows to get an User.
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
-**Condition**: If {userId} is malformed.
+**Condition**: If `{userId}` is malformed.
 
 **Headers**:
 

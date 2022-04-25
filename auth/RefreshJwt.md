@@ -9,6 +9,8 @@ Allows to refresh the JWT access token (technically login) by using the refresh 
 
 **Method**: `GET`
 
+**Path Parameters**: None
+
 **Query Parameters**: None
 
 **Headers**:

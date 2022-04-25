@@ -7,13 +7,17 @@ Deletes an existing User. Only allowed if the requestor is the same as the targe
 
 **URLs**:
 
-`/v1/user/me`
+`/v1/users/me`
 
-`/v1/user/{myUserId}`
+`/v1/users/{userId}`
 
 **Method**: `DELETE`
 
-**Query Parameters**: None
+**Path Parameters**: None
+
+| Parameter |   Type  | Description |
+| --- | --- | --- |
+| userId | string | UUID of the User to delete (notice that only requester ID is allowed). |
 
 **Headers**:
 

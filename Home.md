@@ -28,8 +28,31 @@ The NEWM Server REST API consists of the following:
 
 ## Song
 
-Coming soon...
+[Post Song (Add New Song)](PostSong)
+
+[Patch Song (Update Song)](PatchSong)
+
+[Get Song](GetSong)
+
+[Get Songs](GetSongs)
+
+[Delete Song](DeleteSong)
+
 
 ## Playlist
 
-Coming soon...
+[Post Playlist (Add New Playlist)](PostPlaylist)
+
+[Patch Playlist (Update Playlist)](PatchPlaylist)
+
+[Get Playlist](GetPlaylist)
+
+[Get Playlists](GetPlaylists)
+
+[Delete Playlist](DeletePlaylist)
+
+[Put Playlist Song](PutPlaylistSong)
+
+[Get Playlist Songs](GetPlaylistSongs)
+
+[Delete Playlist Song](DeletePlaylistSong)

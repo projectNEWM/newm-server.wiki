@@ -1,23 +1,19 @@
-# Patch User
+# Put User
 
-Allows to update an existing User. Only allowed if the requestor is the same as the target User.
+Allows to add new User.
 
 
 ## Request
 
-**URLs**: 
+**URL**: `/v1/users`
 
-`/v1/user/me`
+**Method**: `PUT`
 
-`/v1/user/{myUserId}`
-
-**Method**: `PATCH`
+**Path Parameters**: None
 
 **Query Parameters**: None
 
 **Headers**:
-
-`Authorization: Bearer {accessToken}`
 
 `Content-Type: application/json`
 
@@ -31,10 +27,10 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 | pictureUrl | string | Valid URL of image file. | Optional |
 | role | string | User role. | Optional |
 | genres | string list | List of User genres. | Optional |
-| email | string | Valid email address. | Optional |
-| newPassword | string | Plaintext password. | Optional |
-| confirmPassword | string | Plaintext password confirmation. | Required ony if `newPassword` specified. |
-| authCode | string | 2FA Code. | Required only if `email` specified. |
+| email | string | Valid email address. | Required |
+| newPassword | string | Plaintext password. | Required |
+| confirmPassword | string | Plaintext password confirmation. | Required |
+| authCode | string | 2FA Code. | Required |
 
 **Content example**:
 
@@ -47,7 +43,7 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
     "role": "Producer",
     "genres": ["Pop", "Hip Hop", "R&B"],
     "email": "john.doe@gmail.com",
-    "newPassword": "abc1@23",
+    "newPassword": "abc@123",
     "confirmPassword": "abc@123",
     "authCode": "123456"
 }
@@ -77,21 +73,15 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 {
     "code": 400,
     "description": "Bad Request",
-    "cause": "Missing authCode"
+    "cause": "Missing email"
 }
 ```
 
-### 2. Unauthorized
-
-**Code**: `401 UNAUTHORIZED`
-
-**Condition**: If `{accessToken}` is invalid or expired.
-
-### 3. Forbidden
+### 2. Forbidden
 
 **Code**: `403 FORBIDDEN`
 
-**Condition**: If 2FA failed because `authCode` is invalid or if requestor is not the same as target User.
+**Condition**: If 2FA failed because `authCode` is invalid.
 
 **Headers**:
 
@@ -107,7 +97,7 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 }
 ```
 
-### 4. Conflict
+### 3. Conflict
 
 **Code**: `409 CONFLICT`
 
@@ -127,7 +117,7 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 }
 ```
 
-### 5. Unprocessable Entity
+### 4. Unprocessable Entity
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
@@ -148,7 +138,7 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 ```
 ## See Also
 
-[Put User (Add New User)](PutUser)
+[Patch User (Update User)](PatchUser)
 
 [Get User](GetUser)
 

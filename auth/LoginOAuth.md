@@ -15,6 +15,8 @@ Allows login using an OAuth2 provider. Currently supported providers are Google,
 
 **Method**: `POST`
 
+**Path Parameters**: None
+
 **Query Parameters**: None
 
 **Headers**:

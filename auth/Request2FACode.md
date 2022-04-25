@@ -9,6 +9,8 @@ Allows to request a 2FA code (aka verification code) to be send via email.
 
 **Method**: `GET`
 
+**Path Parameters**: None
+
 **Query Parameters**:
 
 | Parameter |   Type  | Description | Requirement Type |

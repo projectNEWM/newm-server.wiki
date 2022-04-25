@@ -8,6 +8,8 @@ Allows login using email and password. On success, provides a JWT access token t
 
 **Method**: `POST`
 
+**Path Parameters**: None
+
 **Query Parameters**: None
 
 **Headers**:
