@@ -56,3 +56,7 @@ The NEWM Server REST API consists of the following:
 [Get Playlist Songs](GetPlaylistSongs)
 
 [Delete Playlist Song](DeletePlaylistSong)
+
+## Cloudinary
+
+[Request Cloudinary Signature](RequestCloudinarySignature)
