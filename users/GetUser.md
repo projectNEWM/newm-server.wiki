@@ -48,7 +48,7 @@ Allows to get an User.
 | nickname | string | User nickname. | Only if available |
 | pictureUrl | string | Valid URL of image file. | Only if available |
 | role | string | User role. | Only if available |
-| genres | string list | List of User genres. | Only if available |
+| genre | string | User genre. | Only if available |
 | email | string | Valid email address. | Only if requester is the same as target User |
 
 **Content example**:
@@ -63,7 +63,7 @@ Allows to get an User.
     "nickname": "Johnny"
     "pictureUrl": "https://somewebsite/john-doe.png",
     "role": "Producer",
-    "genres": ["Pop", "Hip Hop", "R&B"],
+    "genre": "Pop",
     "email": "john.doe@gmail.com"
 }
 ```

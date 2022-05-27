@@ -26,7 +26,7 @@ Allows to add new User.
 | nickname | string | User nickname. | Optional |
 | pictureUrl | string | Valid URL of image file. | Optional |
 | role | string | User role. | Optional |
-| genres | string list | List of User genres. | Optional |
+| genre | string | User genre. | Optional |
 | email | string | Valid email address. | Required |
 | newPassword | string | Plaintext password. | Required |
 | confirmPassword | string | Plaintext password confirmation. | Required |
@@ -41,7 +41,7 @@ Allows to add new User.
     "nickname": "Johnny"
     "pictureUrl": "https://somewebsite/john-doe.png",
     "role": "Producer",
-    "genres": ["Pop", "Hip Hop", "R&B"],
+    "genre": "Pop",
     "email": "john.doe@gmail.com",
     "newPassword": "abc@123",
     "confirmPassword": "abc@123",

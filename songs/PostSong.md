@@ -24,10 +24,10 @@ Allows to add a new Song.
 | Field |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
 | title | string | Song title. | Required |
-| genres | string list | List of genres. | Optional |
+| genre | string | Song genre. | Optional |
 | covertArtUrl | string | Valid URL of covert art picture file. | Optional |
 | description | string | Song description. | Optional |
-| credits | string list | Song production credits | Optional |
+| credits | string | Song production credits. | Optional |
 
 
 **Content example**:
@@ -35,7 +35,7 @@ Allows to add a new Song.
 ```json
 {
     "title": "Blinding Lights",
-    "genres": ["Synthwave","R&B/Soul"],
+    "genre": "Synthwave",
     "covertArtUrl": "https://somewebsite/weeknd-cover.png",
     "description": "Song by The Weeknd",
     "credits": "Produced by Max Martin and Oscar Holter"

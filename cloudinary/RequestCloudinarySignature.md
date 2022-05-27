@@ -26,8 +26,10 @@ Any Cloudinary [Upload Optional Parameter](https://cloudinary.com/documentation/
 
 ```json
 {
-    "format": "jpg",
-    "eager": "w_400,h_300,c_pad"
+    "public_id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
+    "eager": "w_400,h_300,c_pad",
+    "overwrite": true,
+    "auto_tagging": 0.5
 }
 ```
 

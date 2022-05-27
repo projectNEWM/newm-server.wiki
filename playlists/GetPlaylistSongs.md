@@ -40,10 +40,10 @@ Allows to retrieve all Songs in a Playlist.
 | ownerId | string | UUID of the Song owner (creator). | Always |
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
 | title | string | Song title. | Only if available |
-| genres | string list | List of genres. | Only if available |
+| genre | string | Song genre. | Only if available |
 | covertArtUrl | string | Valid URL of covert art picture file. | Only if available |
 | description | string | Song description. | Only if available |
-| credits | string list | Song production credits | Only if available |
+| credits | string | Song production credits. | Only if available |
 
 **Content example**:
 
@@ -54,7 +54,7 @@ Allows to retrieve all Songs in a Playlist.
         "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "createdAt": "2022-04-22T20:47:55.738918",
         "title": "Blinding Lights",
-        "genres": ["Synthwave","R&B/Soul"],
+        "genre": "Synthwave",
         "covertArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
         "credits": "Produced by Max Martin and Oscar Holter"
@@ -64,7 +64,7 @@ Allows to retrieve all Songs in a Playlist.
         "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "createdAt": "2022-05-22T20:46:46.738741",
         "title": "Save Your Tears",
-        "genres": ["Synthwave","R&B/Soul"],
+        "genre": "Synthwave",
         "covertArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
         "credits": "Produced by Max Martin and Oscar Holter"
