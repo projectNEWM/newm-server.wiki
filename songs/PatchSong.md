@@ -28,7 +28,7 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 | --- | --- | --- | --- |
 | title | string | Song title. | Optional |
 | genre | string | Song genre. | Optional |
-| covertArtUrl | string | Valid URL of covert art picture file. | Optional |
+| coverArtUrl | string | Valid URL of covert art picture file. | Optional |
 | description | string | Song description. | Optional |
 | credits | string | Song production credits. | Optional |
 
@@ -38,7 +38,7 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 {
     "title": "Blinding Lights",
     "genre": "Synthwave",
-    "covertArtUrl": "https://somewebsite/weeknd-cover.png",
+    "coverArtUrl": "https://somewebsite/weeknd-cover.png",
     "description": "Song by The Weeknd",
     "credits": "Produced by Max Martin and Oscar Holter"
 }

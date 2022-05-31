@@ -41,7 +41,7 @@ Allows to retrieve all Songs in a Playlist.
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
 | title | string | Song title. | Only if available |
 | genre | string | Song genre. | Only if available |
-| covertArtUrl | string | Valid URL of covert art picture file. | Only if available |
+| coverArtUrl | string | Valid URL of cover art picture file. | Only if available |
 | description | string | Song description. | Only if available |
 | credits | string | Song production credits. | Only if available |
 
@@ -55,7 +55,7 @@ Allows to retrieve all Songs in a Playlist.
         "createdAt": "2022-04-22T20:47:55.738918",
         "title": "Blinding Lights",
         "genre": "Synthwave",
-        "covertArtUrl": "https://somewebsite/weeknd-cover.png",
+        "coverArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
         "credits": "Produced by Max Martin and Oscar Holter"
     },
@@ -65,7 +65,7 @@ Allows to retrieve all Songs in a Playlist.
         "createdAt": "2022-05-22T20:46:46.738741",
         "title": "Save Your Tears",
         "genre": "Synthwave",
-        "covertArtUrl": "https://somewebsite/weeknd-cover.png",
+        "coverArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
         "credits": "Produced by Max Martin and Oscar Holter"
     }

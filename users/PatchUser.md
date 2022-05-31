@@ -40,6 +40,7 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 | email | string | Valid email address. | Optional |
 | newPassword | string | Plaintext password. | Optional |
 | confirmPassword | string | Plaintext password confirmation. | Required ony if `newPassword` specified. |
+| currentPassword | string | Plaintext current password. | Required ony if `newPassword` specified. |
 | authCode | string | 2FA Code. | Required only if `email` specified. |
 
 **Content example**:
@@ -55,6 +56,7 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
     "email": "john.doe@gmail.com",
     "newPassword": "abc1@23",
     "confirmPassword": "abc@123",
+    "currentPassword": "wxy_743",
     "authCode": "123456"
 }
 ```
