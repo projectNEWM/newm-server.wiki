@@ -101,3 +101,5 @@ Allows to add a new Song.
 [Get Songs](GetSongs)
 
 [Delete Song](DeleteSong)
+
+[Upload Song Audio](UploadSongAudio)

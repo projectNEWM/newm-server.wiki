@@ -104,3 +104,5 @@ Deletes an existing Song. Only allowed if the requestor is the Song owner.
 [Get Songs](GetSongs)
 
 [Patch Song](PatchSong)
+
+[Upload Song Audio](UploadSongAudio)

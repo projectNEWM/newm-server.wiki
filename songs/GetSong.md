@@ -115,3 +115,5 @@ Allows to get a Song.
 [Get Songs](GetSongs)
 
 [Delete Song](DeleteSong)
+
+[Upload Song Audio](UploadSongAudio)

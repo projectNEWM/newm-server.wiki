@@ -107,3 +107,5 @@ Allows to get all Songs owned by the requester or by a specific owner.
 [Get Song](GetSong)
 
 [Delete Song](DeleteSong)
+
+[Upload Song Audio](UploadSongAudio)
