@@ -112,7 +112,7 @@ Allows to add new User.
 ```json
 {
     "code": 409,
-    "description": "Conclict",
+    "description": "Conflict",
     "cause": "Already exists: john.doe@gmail.com"
 }
 ```
