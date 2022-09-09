@@ -37,6 +37,7 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 | pictureUrl | string | Valid URL of image file. | Optional |
 | role | string | User role. | Optional |
 | genre | string | User genre. | Optional |
+| walletAddress | string | User wallet address. | Optional |
 | email | string | Valid email address. | Optional |
 | newPassword | string | Plaintext password. | Optional |
 | confirmPassword | string | Plaintext password confirmation. | Required ony if `newPassword` specified. |
@@ -53,6 +54,7 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
     "pictureUrl": "https://somewebsite/john-doe.png",
     "role": "Producer",
     "genre": "Pop",
+    "walletAddress": "addr123456789123456789",
     "email": "john.doe@gmail.com",
     "newPassword": "abc1@23",
     "confirmPassword": "abc@123",

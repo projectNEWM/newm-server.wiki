@@ -49,6 +49,7 @@ Allows to get an User.
 | pictureUrl | string | Valid URL of image file. | Only if available |
 | role | string | User role. | Only if available |
 | genre | string | User genre. | Only if available |
+| walletAddress | string | User wallet address. | Only if available |
 | email | string | Valid email address. | Only if requester is the same as target User |
 
 **Content example**:
@@ -64,6 +65,7 @@ Allows to get an User.
     "pictureUrl": "https://somewebsite/john-doe.png",
     "role": "Producer",
     "genre": "Pop",
+    "walletAddress": "addr123456789123456789",
     "email": "john.doe@gmail.com"
 }
 ```

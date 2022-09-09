@@ -27,6 +27,7 @@ Allows to add new User.
 | pictureUrl | string | Valid URL of image file. | Optional |
 | role | string | User role. | Optional |
 | genre | string | User genre. | Optional |
+| walletAddress | string | User wallet address. | Optional |
 | email | string | Valid email address. | Required |
 | newPassword | string | Plaintext password. | Required |
 | confirmPassword | string | Plaintext password confirmation. | Required |
@@ -42,6 +43,7 @@ Allows to add new User.
     "pictureUrl": "https://somewebsite/john-doe.png",
     "role": "Producer",
     "genre": "Pop",
+    "walletAddress": "addr123456789123456789",
     "email": "john.doe@gmail.com",
     "newPassword": "abc@123",
     "confirmPassword": "abc@123",
