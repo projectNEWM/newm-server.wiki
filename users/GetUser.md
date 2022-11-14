@@ -118,6 +118,8 @@ Allows to get an User.
 
 ## See Also
 
+[Get Users](GetUsers)
+
 [Put User (Add New User)](PutUser)
 
 [Patch User (Update User)](PatchUser)

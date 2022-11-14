@@ -140,3 +140,5 @@ Allows to request uploading a song's audio file.
 [Get Songs](GetSongs)
 
 [Delete Song](DeleteSong)
+
+[Get Song Genres](GetSongGenres)

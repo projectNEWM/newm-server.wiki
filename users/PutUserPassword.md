@@ -112,4 +112,6 @@ Allows to put (reset) the User password.
 
 [Get User](GetUser)
 
+[Get Users](GetUsers)
+
 [Delete User](DeleteUser)

@@ -129,3 +129,5 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 [Delete Song](DeleteSong)
 
 [Upload Song Audio](UploadSongAudio)
+
+[Get Song Genres](GetSongGenres)

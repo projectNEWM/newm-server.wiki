@@ -103,3 +103,5 @@ Allows to add a new Song.
 [Delete Song](DeleteSong)
 
 [Upload Song Audio](UploadSongAudio)
+
+[Get Song Genres](GetSongGenres)

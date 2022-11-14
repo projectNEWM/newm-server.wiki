@@ -1,6 +1,6 @@
 # Get Playlists
 
-Allows to retrieve all Playlists owned by the requester or by a specific owner.
+Allows to retrieve Playlists by all owners or a specific owner. This endpoint supports pagination. 
 
 ## Request
 
@@ -14,7 +14,10 @@ Allows to retrieve all Playlists owned by the requester or by a specific owner.
 
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| ownerId | string | UUID of the User/Owner of the playlists to retrieve. Required only to retrieve playlists by an owner other than the requester.  | Optional |
+| ownerId | string | UUID of the User/Owner of the playlists to retrieve or "me" to retrieve the caller's playlists. If missing, defaults to all owners.  | Optional |
+| offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
+| limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
+
 
 **Headers**:
 

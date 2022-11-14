@@ -22,6 +22,8 @@ The NEWM Server REST API consists of the following:
 
 [Get User](GetUser)
 
+[Get Users](GetUsers)
+
 [Delete User](DeleteUser)
 
 [Put User Password (Reset Password)](PutUserPassword)
@@ -39,6 +41,8 @@ The NEWM Server REST API consists of the following:
 [Delete Song](DeleteSong)
 
 [Upload Song Audio](UploadSongAudio)
+
+[Get Song Genres](GetSongGenres)
 
 ## Playlist
 

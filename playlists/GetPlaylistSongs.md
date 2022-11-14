@@ -1,6 +1,6 @@
 # Get Playlist Songs
 
-Allows to retrieve all Songs in a Playlist.
+Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
 
 
 ## Request
@@ -14,6 +14,8 @@ Allows to retrieve all Songs in a Playlist.
 | Parameter |   Type  | Description |
 | --- | --- | --- |
 | playlistId | string | UUID of the Playlist to retrieve. |
+| offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
+| limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
 
 **Query Parameters**: None
 

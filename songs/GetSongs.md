@@ -1,6 +1,6 @@
 # Get Songs
 
-Allows to get all Songs owned by the requester or by a specific owner.
+Allows to get Songs by all owners or a specific owner. This endpoint supports pagination.
 
 
 ## Request
@@ -15,7 +15,8 @@ Allows to get all Songs owned by the requester or by a specific owner.
 
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| ownerId | string | UUID of the User/Owner of the songs to retrieve. Required only to retrieve songs by an owner other than the requester.  | Optional |
+| ownerId | string | UUID of the User/Owner of the songs to retrieve or "me" to retrieve the caller's songs.  If missing, defaults to all owners.  | Optional || offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
+| limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
 
 **Headers**:
 
@@ -109,3 +110,5 @@ Allows to get all Songs owned by the requester or by a specific owner.
 [Delete Song](DeleteSong)
 
 [Upload Song Audio](UploadSongAudio)
+
+[Get Song Genres](GetSongGenres)

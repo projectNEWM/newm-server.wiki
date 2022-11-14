@@ -52,4 +52,6 @@ Deletes an existing User. Only allowed if the requestor is the same as the targe
 
 [Get User](GetUser)
 
+[Get Users](GetUsers)
+
 [Put User Password (Reset Password)](PutUserPassword)

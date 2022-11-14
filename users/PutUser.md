@@ -144,6 +144,8 @@ Allows to add new User.
 
 [Get User](GetUser)
 
+[Get Users](GetUsers)
+
 [Delete User](DeleteUser)
 
 [Put User Password (Reset Password)](PutUserPassword)
