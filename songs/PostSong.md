@@ -24,10 +24,15 @@ Allows to add a new Song.
 | Field |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
 | title | string | Song title. | Required |
-| genre | string | Song genre. | Optional |
+| genre | string | Song genre. | Required |
 | coverArtUrl | string | Valid URL of cover art picture file. | Optional |
 | description | string | Song description. | Optional |
 | credits | string | Song production credits. | Optional |
+| streamUrl | string | Song streamig URL. | Optional |
+| nftPolicyId | string | Song NFT Policy ID. | Optional |
+| nftName | string | Song NFT Name. | Optional |
+| mintingStatus | string | Song minting status (valid values: NotEarning, Earning, Pending, Rejected) | Optional |
+| marketplaceStatus | string | Song marketplace status (valid values: NotSelling, Selling) | Optional |
 
 
 **Content example**:
@@ -38,7 +43,12 @@ Allows to add a new Song.
     "genre": "Synthwave",
     "coverArtUrl": "https://somewebsite/weeknd-cover.png",
     "description": "Song by The Weeknd",
-    "credits": "Produced by Max Martin and Oscar Holter"
+    "credits": "Produced by Max Martin and Oscar Holter",
+    "streamUrl": "https://www.example.com/blinding_lights.m4a",
+    "nftPolicyId": "11123344555",
+    "nftPolicyName": "Blinding Lights NFT",
+    "mintingStatus": "Earning",
+    "marketplaceStatus": "Selling"
 }
 ```
 

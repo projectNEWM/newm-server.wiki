@@ -31,6 +31,11 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 | coverArtUrl | string | Valid URL of covert art picture file. | Optional |
 | description | string | Song description. | Optional |
 | credits | string | Song production credits. | Optional |
+| streamUrl | string | Song streamig URL. | Optional |
+| nftPolicyId | string | Song NFT Policy ID. | Optional |
+| nftName | string | Song NFT Name. | Optional |
+| mintingStatus | string | Song minting status (valid values: NotEarning, Earning, Pending, Rejected) | Optional |
+| marketplaceStatus | string | Song marketplace status (valid values: NotSelling, Selling) | Optional |
 
 **Content example**:
 
