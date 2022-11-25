@@ -1,6 +1,6 @@
 # Get Song Genres
 
-Allows to get Song Genres, ordered from most to less common, by all owners or a specific owner. This endpoint supports pagination.
+Allows to get Song Genres ordered from most to less common. This endpoint supports pagination and filtering.
 
 
 ## Request
@@ -15,9 +15,13 @@ Allows to get Song Genres, ordered from most to less common, by all owners or a 
 
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| ownerId | string | UUID of the User/Owner of the song genres to retrieve or "me" to retrieve the caller's song genres. If missing, defaults to all owners. | Optional || ownerId | string | UUID of the User/Owner of the song genres to retrieve. Required only to retrieve songs by an owner other than the requester.  | Optional |
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
+| ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
+| ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
+| genres | string list | Comma-separated list of song genres to filter-out results. If missing, defaults to no filtering out.| Optional |
+| olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
+| newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 
 **Headers**:
 

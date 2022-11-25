@@ -14,10 +14,14 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
 | Parameter |   Type  | Description |
 | --- | --- | --- |
 | playlistId | string | UUID of the Playlist to retrieve. |
+
+
+**Query Parameters**:
+
+| Parameter |   Type  | Description | Requirement Type |
+| --- | --- | --- | --- |
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
-
-**Query Parameters**: None
 
 **Headers**:
 

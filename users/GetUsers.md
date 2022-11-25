@@ -1,6 +1,6 @@
 # Get Users
 
-Allows to get all Users. This endpoint supports pagination.
+Allows to get Users. This endpoint supports pagination and filtering.
 
 
 ## Request
@@ -11,17 +11,18 @@ Allows to get all Users. This endpoint supports pagination.
 
 **Method**: `GET`
 
-**Path Parameters**:
+**Path Parameters**: None
 
-| Parameter |   Type  | Description |
-| --- | --- | --- |
-| userId | string | UUID of the User to retrieve. |
+**Query Parameters**:
+
+| Parameter |   Type  | Description | Requirement Type |
+| --- | --- | --- | --- |
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
+| ids | string list | Comma-separated list of user UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
+| roles | string list | Comma-separated list of user roles to filter-out results. If missing, defaults to no filtering out.| Optional |
+| genres | string list | Comma-separated list of user genres to filter-out results. If missing, defaults to no filtering out.| Optional |
 
-
-
-**Query Parameters**: None
 
 **Headers**:
 
