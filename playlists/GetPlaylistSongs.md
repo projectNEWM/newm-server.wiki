@@ -45,11 +45,17 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
 | id | string | UUID of the Song. | Always |
 | ownerId | string | UUID of the Song owner (creator). | Always |
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
-| title | string | Song title. | Only if available |
-| genre | string | Song genre. | Only if available |
+| title | string | Song title. | Always |
+| genre | string | Song genre. | Always |
 | coverArtUrl | string | Valid URL of cover art picture file. | Only if available |
 | description | string | Song description. | Only if available |
 | credits | string | Song production credits. | Only if available |
+| duration | integer | Song duration in milliseconds. | Only if available |
+| streamUrl | string | Song streaming URL. | Only if available |
+| nftPolicyId | string | Song NFT Policy ID. | Only if available |
+| nftName | string | Song NFT Name. | Only if available |
+| mintingStatus | string | Song minting status (valid values: NotEarning, Earning, Pending, Rejected) | Only if available |
+| marketplaceStatus | string | Song marketplace status (valid values: NotSelling, Selling) | Only if available |
 
 **Content example**:
 
@@ -63,7 +69,13 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
         "genre": "Synthwave",
         "coverArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
-        "credits": "Produced by Max Martin and Oscar Holter"
+        "credits": "Produced by Max Martin and Oscar Holter",
+        "duration": 132202,
+        "streamUrl": "https://www.example.com/blinding_lights.m4a",
+        "nftPolicyId": "11123344555",
+        "nftPolicyName": "Blinding Lights NFT",
+        "mintingStatus": "Earning",
+        "marketplaceStatus": "Selling"
     },
     {
         "id": "5cd11788-4cc1-4768-b4fa-4c0f519a94c5",
@@ -73,10 +85,17 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
         "genre": "Synthwave",
         "coverArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
-        "credits": "Produced by Max Martin and Oscar Holter"
+        "credits": "Produced by Max Martin and Oscar Holter",
+        "duration": 143200,
+        "streamUrl": "https://www.example.com/save_your_tears.m4a",
+        "nftPolicyId": "4444555666",
+        "nftPolicyName": "Save Your Tears NFT",
+        "mintingStatus": "NotEarning",
+        "marketplaceStatus": "NotSelling"
     }
 ]
 ```
+
 ## ❌ Error Responses
 
 ### 1. Unauthorized

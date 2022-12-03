@@ -43,7 +43,8 @@ Allows to get a Song.
 | coverArtUrl | string | Valid URL of cover art picture file. | Only if available |
 | description | string | Song description. | Only if available |
 | credits | string | Song production credits. | Only if available |
-| streamUrl | string | Song streamig URL. | Only if available |
+| duration | integer | Song duration in milliseconds. | Only if available |
+| streamUrl | string | Song streaming URL. | Only if available |
 | nftPolicyId | string | Song NFT Policy ID. | Only if available |
 | nftName | string | Song NFT Name. | Only if available |
 | mintingStatus | string | Song minting status (valid values: NotEarning, Earning, Pending, Rejected) | Only if available |
@@ -63,6 +64,7 @@ Allows to get a Song.
     "credits": "Produced by Max Martin and Oscar Holter",
     "description": "Song by The Weeknd",
     "credits": "Produced by Max Martin and Oscar Holter",
+    "duration": 132202,    
     "streamUrl": "https://www.example.com/blinding_lights.m4a",
     "nftPolicyId": "11123344555",
     "nftPolicyName": "Blinding Lights NFT",
