@@ -53,8 +53,8 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 | streamUrl | string | Song streaming URL. | Only if available |
 | nftPolicyId | string | Song NFT Policy ID. | Only if available |
 | nftName | string | Song NFT Name. | Only if available |
-| mintingStatus | string | Song minting status (valid values: NotEarning, Earning, Pending, Rejected) | Only if available |
-| marketplaceStatus | string | Song marketplace status (valid values: NotSelling, Selling) | Only if available |
+| mintingStatus | string | Song minting status. Valid values are: *Undistributed*, *StreamTokenAgreementApproved*, *MintingPaymentRequested*, *MintingPaymentReceived*, *ReadyToDistribute*, *SubmittedForDistribution*, *Distributed*, *Declined*, *Pending* &  *Minted* | Always |
+| marketplaceStatus | string | Song marketplace status. Valid valid values are: *NotSelling* & *Selling*. | Always |
 
 **Content example**:
 
@@ -73,7 +73,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
         "streamUrl": "https://www.example.com/blinding_lights.m4a",
         "nftPolicyId": "11123344555",
         "nftPolicyName": "Blinding Lights NFT",
-        "mintingStatus": "Earning",
+        "mintingStatus": "Minted",
         "marketplaceStatus": "Selling"
     },
     {
@@ -89,7 +89,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
         "streamUrl": "https://www.example.com/save_your_tears.m4a",
         "nftPolicyId": "4444555666",
         "nftPolicyName": "Save Your Tears NFT",
-        "mintingStatus": "NotEarning",
+        "mintingStatus": "Minted",
         "marketplaceStatus": "NotSelling"
     }
 ]

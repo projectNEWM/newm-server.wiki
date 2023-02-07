@@ -32,8 +32,8 @@ Allows to add a new Song.
 | streamUrl | string | Song streaming URL. This field is automatically updated after the song audio file is uploaded. | Optional |
 | nftPolicyId | string | Song NFT Policy ID. | Optional |
 | nftName | string | Song NFT Name. | Optional |
-| mintingStatus | string | Song minting status (valid values: NotEarning, Earning, Pending, Rejected) | Optional |
-| marketplaceStatus | string | Song marketplace status (valid values: NotSelling, Selling) | Optional |
+| mintingStatus | string | Song minting status. This field is automatically updated. Valid values are: *Undistributed*, *StreamTokenAgreementApproved*, *MintingPaymentRequested*, *MintingPaymentReceived*, *ReadyToDistribute*, *SubmittedForDistribution*, *Distributed*, *Declined*, *Pending* &  *Minted* | Optional |
+| marketplaceStatus | string | Song marketplace status. This field is automatically updated. Valid valid values are: *NotSelling* & *Selling*. | Optional |
 
 
 **Content example**:
@@ -47,9 +47,7 @@ Allows to add a new Song.
     "credits": "Produced by Max Martin and Oscar Holter",
     "streamUrl": "https://www.example.com/blinding_lights.m4a",
     "nftPolicyId": "11123344555",
-    "nftPolicyName": "Blinding Lights NFT",
-    "mintingStatus": "Earning",
-    "marketplaceStatus": "Selling"
+    "nftPolicyName": "Blinding Lights NFT"
 }
 ```
 
