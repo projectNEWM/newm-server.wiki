@@ -45,7 +45,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 | ownerId | string | UUID of the Song owner (creator). | Always |
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
 | title | string | Song title. | Always |
-| genre | string | Song genre. | Always |
+| genres | string array | Song genres. | Always |
 | coverArtUrl | string | Valid URL of cover art picture file. | Only if available |
 | description | string | Song description. | Only if available |
 | credits | string | Song production credits. | Only if available |
@@ -65,7 +65,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
         "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "createdAt": "2022-04-22T20:47:55.738918",
         "title": "Blinding Lights",
-        "genre": "Synthwave",
+        "genres": ["Synthwave", "Synthpop"],
         "coverArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
         "credits": "Produced by Max Martin and Oscar Holter",
@@ -81,7 +81,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
         "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "createdAt": "2022-05-22T20:46:46.738741",
         "title": "Save Your Tears",
-        "genre": "Synthwave",
+        "genres": ["Synthwave", "Synthpop"],
         "coverArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
         "credits": "Produced by Max Martin and Oscar Holter",
