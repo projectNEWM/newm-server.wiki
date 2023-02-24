@@ -134,6 +134,8 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 
 [Delete Song](DeleteSong)
 
-[Upload Song Audio](UploadSongAudio)
+[Request Song Audio Upload](RequestSongAudioUpload)
+
+[Request Song Agreement Upload](RequestSongAgreementUpload)
 
 [Get Song Genres](GetSongGenres)

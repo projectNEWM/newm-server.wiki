@@ -105,6 +105,8 @@ Deletes an existing Song. Only allowed if the requestor is the Song owner.
 
 [Patch Song](PatchSong)
 
-[Upload Song Audio](UploadSongAudio)
+[Request Song Audio Upload](RequestSongAudioUpload)
+
+[Request Song Agreement Upload](RequestSongAgreementUpload)
 
 [Get Song Genres](GetSongGenres)

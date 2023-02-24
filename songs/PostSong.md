@@ -111,6 +111,8 @@ Allows to add a new Song.
 
 [Delete Song](DeleteSong)
 
-[Upload Song Audio](UploadSongAudio)
+[Request Song Audio Upload](RequestSongAudioUpload)
+
+[Request Song Agreement Upload](RequestSongAgreementUpload)
 
 [Get Song Genres](GetSongGenres)

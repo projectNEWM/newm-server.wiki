@@ -1,11 +1,11 @@
-# Upload Song Audio
+# Request Song Agreement Upload
 
-Allows to request uploading a song's audio file.
+Allows to request uploading the Song Stream Token Agreement file.
 
 
 ## Request
 
-**URL**: `/v1/songs/{songId}/upload`
+**URL**: `/v1/songs/{songId}/upload/agreement`
 
 **Method**: `POST`
 
@@ -13,7 +13,7 @@ Allows to request uploading a song's audio file.
 
 | Parameter |   Type  | Description |
 | --- | --- | --- |
-| songId | string | UUID of the Song to upload audio file. |
+| songId | string | UUID of the Song to upload agreement file. |
 
 
 **Query Parameters**: None
@@ -28,14 +28,14 @@ Allows to request uploading a song's audio file.
 
 | Field |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| fileName | string | Audio file name. | Required |
+| fileName | string | Agreement file name. | Required |
 
 
 **Content example**:
 
 ```json
 {
-    "fileName": "blinding_lights.m4a"
+    "fileName": "stream_token_agreement.pdf"
 }
 ```
 
@@ -57,7 +57,7 @@ Allows to request uploading a song's audio file.
 
 ```json
 {
-    "uploadUrl": "https://www.example.com/blinding_lights.m4a?signature=12345678"
+    "uploadUrl": "https://www.example.com/stream_token_agreement.pdf?signature=12345678"
 }
 ```
 
@@ -142,3 +142,5 @@ Allows to request uploading a song's audio file.
 [Delete Song](DeleteSong)
 
 [Get Song Genres](GetSongGenres)
+
+[Request Song Audio Upload](RequestSongAudioUpload)

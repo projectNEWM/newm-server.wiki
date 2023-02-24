@@ -132,6 +132,8 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 
 [Delete Song](DeleteSong)
 
-[Upload Song Audio](UploadSongAudio)
+[Request Song Audio Upload](RequestSongAudioUpload)
+
+[Request Song Agreement Upload](RequestSongAgreementUpload)
 
 [Get Song Genres](GetSongGenres)

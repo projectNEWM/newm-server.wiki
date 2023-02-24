@@ -86,4 +86,6 @@ Allows to get Song Genres ordered from most to less common. This endpoint suppor
 
 [Delete Song](DeleteSong)
 
-[Upload Song Audio](UploadSongAudio)
+[Request Song Audio Upload](RequestSongAudioUpload)
+
+[Request Song Agreement Upload](RequestSongAgreementUpload)
