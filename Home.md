@@ -67,3 +67,9 @@ The NEWM Server REST API consists of the following:
 ## Cloudinary
 
 [Request Cloudinary Signature](RequestCloudinarySignature)
+
+## iDenfy
+
+[Create iDenfy Verification Session](CreateIdenfyVerificationSession)
+
+[Report iDenfy Verification Result (Callback)](ReportIdenfyVerificationResult)
