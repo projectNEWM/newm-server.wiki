@@ -136,6 +136,6 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 
 [Request Song Audio Upload](RequestSongAudioUpload)
 
-[Request Song Agreement Upload](RequestSongAgreementUpload)
+[Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
 [Get Song Genres](GetSongGenres)

@@ -134,6 +134,6 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 
 [Request Song Audio Upload](RequestSongAudioUpload)
 
-[Request Song Agreement Upload](RequestSongAgreementUpload)
+[Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
 [Get Song Genres](GetSongGenres)

@@ -5,7 +5,7 @@ Allows to request uploading the Song audio file.
 
 ## Request
 
-**URL**: `/v1/songs/{songId}/upload/audio`
+**URL**: `/v1/songs/{songId}/audio`
 
 **Method**: `POST`
 
@@ -143,4 +143,4 @@ Allows to request uploading the Song audio file.
 
 [Get Song Genres](GetSongGenres)
 
-[Request Song Agreement Upload](RequestSongAgreementUpload)
+[Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)

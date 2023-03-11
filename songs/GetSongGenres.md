@@ -88,4 +88,4 @@ Allows to get Song Genres ordered from most to less common. This endpoint suppor
 
 [Request Song Audio Upload](RequestSongAudioUpload)
 
-[Request Song Agreement Upload](RequestSongAgreementUpload)
+[Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)

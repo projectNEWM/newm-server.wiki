@@ -113,6 +113,6 @@ Allows to add a new Song.
 
 [Request Song Audio Upload](RequestSongAudioUpload)
 
-[Request Song Agreement Upload](RequestSongAgreementUpload)
+[Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
 [Get Song Genres](GetSongGenres)

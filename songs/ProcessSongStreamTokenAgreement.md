@@ -1,19 +1,19 @@
-# Request Song Agreement Upload
+# Process Song Stream Token Agreement
 
-Allows to request uploading the Song Stream Token Agreement file.
+Allows to request processing (acceptance or decline) of a Song's Stream Token Agreement.
 
 
 ## Request
 
-**URL**: `/v1/songs/{songId}/upload/agreement`
+**URL**: `/v1/songs/{songId}/agreement`
 
-**Method**: `POST`
+**Method**: `PUT`
 
 **Path Parameters**:
 
 | Parameter |   Type  | Description |
 | --- | --- | --- |
-| songId | string | UUID of the Song to upload agreement file. |
+| songId | string | UUID of the associated Song  |
 
 
 **Query Parameters**: None
@@ -28,38 +28,22 @@ Allows to request uploading the Song Stream Token Agreement file.
 
 | Field |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| fileName | string | Agreement file name. | Required |
+| accepted | boolean | Indicates if the agreement is accepted or declined. If `true`, the Song `mintingStatus` is set to `StreamTokenAgreementApproved`. Otherwise, is set to `Undistributed`.| Required |
 
 
 **Content example**:
 
 ```json
 {
-    "fileName": "stream_token_agreement.pdf"
+    "accepted": true
 }
 ```
 
 ## ✅ Success Response
 
-**Code**: `200 OK`
+**Code**: `204 NO CONTENT`
 
-**Headers**:
-
-`Content-Type: application/json`
-
-**Content**:
-
-| Field |   Type  | Description | Condition |
-| --- | --- | --- | --- |
-| uploadUrl | string | URL to upload the audio file. | Always |
-
-**Content example**:
-
-```json
-{
-    "uploadUrl": "https://www.example.com/stream_token_agreement.pdf?signature=12345678"
-}
-```
+**Headers**: None
 
 ## ❌ Error Responses
 

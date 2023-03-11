@@ -107,6 +107,6 @@ Deletes an existing Song. Only allowed if the requestor is the Song owner.
 
 [Request Song Audio Upload](RequestSongAudioUpload)
 
-[Request Song Agreement Upload](RequestSongAgreementUpload)
+[Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
 [Get Song Genres](GetSongGenres)
