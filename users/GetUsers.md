@@ -22,6 +22,8 @@ Allows to get Users. This endpoint supports pagination and filtering.
 | ids | string list | Comma-separated list of user UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
 | roles | string list | Comma-separated list of user roles to filter-out results. If missing, defaults to no filtering out.| Optional |
 | genres | string list | Comma-separated list of user genres to filter-out results. If missing, defaults to no filtering out.| Optional |
+| olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
+| newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 
 
 **Headers**:
@@ -43,12 +45,14 @@ Allows to get Users. This endpoint supports pagination and filtering.
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
 | id | string | UUID of the User. | Always |
+| createdAt | string | Date and time when the User was created (ISO-8601 format). | Always |
 | firstName | string | User first name. | Only if available |
 | lastName | string | User last name. | Only if available |
 | nickname | string | User nickname. | Only if available |
 | pictureUrl | string | Valid URL of image file. | Only if available |
 | role | string | User role. | Only if available |
 | genre | string | User genre. | Only if available |
+| biography | string | User biography. | Only if available |
 
 **Content example**:
 
@@ -61,7 +65,8 @@ Allows to get Users. This endpoint supports pagination and filtering.
        "nickname": "Johnny"
        "pictureUrl": "https://somewebsite/john-doe.png",
        "role": "Producer",
-       "genre": "Pop"
+       "genre": "Pop",
+       "biography": "John is a leading Pop Music Producer"
    },
    {
        "id": "46550a07-31f3-48b1-8e12-b7c2a9fcde93",
@@ -70,7 +75,8 @@ Allows to get Users. This endpoint supports pagination and filtering.
        "nickname": "J"
        "pictureUrl": "https://somewebsite/jane-doe.png",
        "role": "Singer",
-       "genre": "R&B"
+       "genre": "R&B",
+       "biography": "Jane is a leading R&B Singer"
    }	
 ]
 ```

@@ -41,6 +41,7 @@ Allows to get an User.
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
 | id | string | UUID of the User. | Always |
+| createdAt | string | Date and time when the User was created (ISO-8601 format). | Always |
 | oauthType | string | OAuth type. | Only if requester is the same as target User, and logged in via OAuth. |
 | oauthId | string | OAuth Identifier. | Only if requester is the same as target User, and logged in via OAuth. |
 | firstName | string | User first name. | Only if available |
@@ -49,7 +50,8 @@ Allows to get an User.
 | pictureUrl | string | Valid URL of image file. | Only if available |
 | role | string | User role. | Only if available |
 | genre | string | User genre. | Only if available |
-| walletAddress | string | User wallet address. | Only if available |
+| biography | string | User biography. | Only if available |
+| walletAddress | string | User wallet address. | Only if requester is the same as target User |
 | email | string | Valid email address. | Only if requester is the same as target User |
 
 **Content example**:
@@ -57,6 +59,7 @@ Allows to get an User.
 ```json
 {
     "id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
+    "createdAt": "2022-04-22T20:47:55.738918",
     "oauthType": "Facebook",
     "oauthId": "10234453819462801",
     "firstName": "John",
@@ -65,6 +68,7 @@ Allows to get an User.
     "pictureUrl": "https://somewebsite/john-doe.png",
     "role": "Producer",
     "genre": "Pop",
+    "biography": "John is a leading Pop Music Producer",
     "walletAddress": "addr123456789123456789",
     "email": "john.doe@gmail.com"
 }
