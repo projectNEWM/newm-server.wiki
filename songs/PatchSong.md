@@ -28,6 +28,7 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 | --- | --- | --- | --- |
 | title | string | Song title. | Optional |
 | genres | string array | Song genres. | Optional |
+| moods | string array | Song moods. | Optional |
 | coverArtUrl | string | Valid URL of covert art picture file. | Optional |
 | description | string | Song description. | Optional |
 | credits | string | Song production credits. | Optional |

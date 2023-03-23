@@ -20,6 +20,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 | ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
 | ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
 | genres | string list | Comma-separated list of song genres to filter-out results. If missing, defaults to no filtering out.| Optional |
+| moods | string list | Comma-separated list of song moods to filter-out results. If missing, defaults to no filtering out.| Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 
@@ -46,6 +47,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
 | title | string | Song title. | Always |
 | genres | string array | Song genres. | Always |
+| moods | string array | Song moods. | Only if available |
 | coverArtUrl | string | Valid URL of cover art picture file. | Only if available |
 | description | string | Song description. | Only if available |
 | credits | string | Song production credits. | Only if available |
@@ -66,6 +68,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
         "createdAt": "2022-04-22T20:47:55.738918",
         "title": "Blinding Lights",
         "genres": ["Synthwave", "Synthpop"],
+        "moods": ["Cool", "Upbeat"],
         "coverArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
         "credits": "Produced by Max Martin and Oscar Holter",
@@ -82,6 +85,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
         "createdAt": "2022-05-22T20:46:46.738741",
         "title": "Save Your Tears",
         "genres": ["Synthwave", "Synthpop"],
+        "moods": ["Sentimental", "Sophisticated"],
         "coverArtUrl": "https://somewebsite/weeknd-cover.png",
         "description": "Song by The Weeknd",
         "credits": "Produced by Max Martin and Oscar Holter",

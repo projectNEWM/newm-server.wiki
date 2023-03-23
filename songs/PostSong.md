@@ -25,6 +25,7 @@ Allows to add a new Song.
 | --- | --- | --- | --- |
 | title | string | Song title. | Required |
 | genres | string array | Song genres. | Required |
+| moods | string array | Song moods. | Optional |
 | coverArtUrl | string | Valid URL of cover art picture file. | Optional |
 | description | string | Song description. | Optional |
 | credits | string | Song production credits. | Optional |
@@ -42,6 +43,7 @@ Allows to add a new Song.
 {
     "title": "Blinding Lights",
     "genres": ["Synthwave", "Synthpop"],
+    "moods": ["Cool", "Upbeat"],
     "coverArtUrl": "https://somewebsite/weeknd-cover.png",
     "description": "Song by The Weeknd",
     "credits": "Produced by Max Martin and Oscar Holter",

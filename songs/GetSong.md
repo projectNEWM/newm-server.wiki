@@ -40,6 +40,7 @@ Allows to get a Song.
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
 | title | string | Song title. | Always |
 | genres | string array | Song genres. | Always |
+| moods | string array | Song moods. | Only if available |
 | coverArtUrl | string | Valid URL of cover art picture file. | Only if available |
 | description | string | Song description. | Only if available |
 | credits | string | Song production credits. | Only if available |
@@ -59,6 +60,7 @@ Allows to get a Song.
     "createdAt": "2022-04-22T20:47:55.738918",
     "title": "Blinding Lights",
     "genres": ["Synthwave", "Synthpop"],
+    "moods": ["Cool", "Upbeat"],
     "coverArtUrl": "https://somewebsite/weeknd-cover.png",
     "description": "Song by The Weeknd",
     "credits": "Produced by Max Martin and Oscar Holter",
