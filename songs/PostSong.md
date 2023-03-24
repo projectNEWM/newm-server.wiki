@@ -111,6 +111,8 @@ Allows to add a new Song.
 
 [Get Songs](GetSongs)
 
+[Get Song Count](GetSongCount)
+
 [Delete Song](DeleteSong)
 
 [Request Song Audio Upload](RequestSongAudioUpload)
@@ -118,3 +120,5 @@ Allows to add a new Song.
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
 [Get Song Genres](GetSongGenres)
+
+[Get Song Genre Count](GetSongGenreCount)

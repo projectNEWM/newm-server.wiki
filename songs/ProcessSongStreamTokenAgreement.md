@@ -123,8 +123,12 @@ Allows to request processing (acceptance or decline) of a Song's Stream Token Ag
 
 [Get Songs](GetSongs)
 
+[Get Song Count](GetSongCount)
+
 [Delete Song](DeleteSong)
 
 [Get Song Genres](GetSongGenres)
 
 [Request Song Audio Upload](RequestSongAudioUpload)
+
+[Get Song Genre Count](GetSongGenreCount)

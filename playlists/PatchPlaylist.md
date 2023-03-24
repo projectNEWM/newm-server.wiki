@@ -115,6 +115,8 @@ Allows to update an existing Playlist. Only allowed if the requestor is the Play
 
 [Get Playlists](GetPlaylists)
 
+[Get Playlist Count](GetPlaylistCount)
+
 [Delete Playlist](DeletePlaylist)
 
 [Put Playlist Song](PutPlaylistSong)

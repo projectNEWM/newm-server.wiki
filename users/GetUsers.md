@@ -91,11 +91,13 @@ Allows to get Users. This endpoint supports pagination and filtering.
 
 ## See Also
 
-[Get User (Get User)](GettUser)
-
 [Put User (Add New User)](PutUser)
 
 [Patch User (Update User)](PatchUser)
+
+[Get User (Get User)](GettUser)
+
+[Get User Count](GetUserCount)
 
 [Delete User](DeleteUser)
 

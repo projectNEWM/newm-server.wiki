@@ -103,6 +103,8 @@ Deletes an existing Song. Only allowed if the requestor is the Song owner.
 
 [Get Songs](GetSongs)
 
+[Get Song Count](GetSongCount)
+
 [Patch Song](PatchSong)
 
 [Request Song Audio Upload](RequestSongAudioUpload)
@@ -110,3 +112,5 @@ Deletes an existing Song. Only allowed if the requestor is the Song owner.
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
 [Get Song Genres](GetSongGenres)
+
+[Get Song Genre Count](GetSongGenreCount)

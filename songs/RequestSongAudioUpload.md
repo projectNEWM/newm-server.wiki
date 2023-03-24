@@ -139,8 +139,12 @@ Allows to request uploading the Song audio file.
 
 [Get Songs](GetSongs)
 
+[Get Song Count](GetSongCount)
+
 [Delete Song](DeleteSong)
 
 [Get Song Genres](GetSongGenres)
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
+
+[Get Song Genre Count](GetSongGenreCount)

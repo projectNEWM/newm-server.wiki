@@ -148,6 +148,8 @@ Allows to add new User.
 
 [Get Users](GetUsers)
 
+[Get User Count](GetUserCount)
+
 [Delete User](DeleteUser)
 
 [Put User Password (Reset Password)](PutUserPassword)

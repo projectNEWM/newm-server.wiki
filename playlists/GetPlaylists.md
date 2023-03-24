@@ -97,6 +97,8 @@ Allows to retrieve Playlists. This endpoint supports pagination and filtering.
 
 [Patch Playlist (Update Playlist)](PatchPlaylist)
 
+[Get Playlist Count](GetPlaylistCount)
+
 [Get Playlist](GetPlaylist)
 
 [Delete Playlist](DeletePlaylist)

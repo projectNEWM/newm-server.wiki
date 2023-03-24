@@ -133,6 +133,8 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 
 [Get Songs](GetSongs)
 
+[Get Song Count](GetSongCount)
+
 [Delete Song](DeleteSong)
 
 [Request Song Audio Upload](RequestSongAudioUpload)
@@ -140,3 +142,5 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
 [Get Song Genres](GetSongGenres)
+
+[Get Song Genre Count](GetSongGenreCount)

@@ -17,6 +17,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 | --- | --- | --- | --- |
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
+| phrase | string | Case-insensitive phrase to filter out songs by searching on the `title`, `description`, `credits` and `nftName` fields. If missing, defaults to no filtering out.| Optional |
 | ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
 | ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
 | genres | string list | Comma-separated list of song genres to filter-out results. If missing, defaults to no filtering out.| Optional |
@@ -132,6 +133,8 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 
 [Patch Song (Update Song)](PatchSong)
 
+[Get Song Count](GetSongCount)
+
 [Get Song](GetSong)
 
 [Delete Song](DeleteSong)
@@ -141,3 +144,5 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
 [Get Song Genres](GetSongGenres)
+
+[Get Song Genre Count](GetSongGenreCount)

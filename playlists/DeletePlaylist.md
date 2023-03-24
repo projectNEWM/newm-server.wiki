@@ -105,6 +105,8 @@ Deletes an existing Playlist. Only allowed if the requestor is the Playlist owne
 
 [Get Playlists](GetPlaylists)
 
+[Get Playlist Count](GetPlaylistCount)
+
 [Put Playlist Song](PutPlaylistSong)
 
 [Get Playlist Songs](GetPlaylistSongs)

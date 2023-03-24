@@ -157,6 +157,8 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
 
 [Get Playlists](GetPlaylists)
 
+[Get Playlist Count](GetPlaylistCount)
+
 [Delete Playlist](DeletePlaylist)
 
 [Put Playlist Song](PutPlaylistSong)

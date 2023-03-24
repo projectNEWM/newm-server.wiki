@@ -166,6 +166,8 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 
 [Get Users](GetUsers)
 
+[Get User Count](GetUserCount)
+
 [Delete User](DeleteUser)
 
 [Put User Password (Reset Password)](PutUserPassword)

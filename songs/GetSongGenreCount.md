@@ -1,0 +1,100 @@
+# Get Song Genre Count
+
+Allows to get the song genre count based on filters.
+
+
+## Request
+
+**URLs**: `/v1/songs/genres/count`
+
+**Method**: `GET`
+
+**Path Parameters**: None
+
+**Query Parameters**:
+
+| Parameter |   Type  | Description | Requirement Type |
+| --- | --- | --- | --- |
+| phrase | string | Case-insensitive phrase to filter out songs by searching on the `title`, `description`, `credits` and `nftName` fields. If missing, defaults to no filtering out.| Optional |
+| ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
+| ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
+| genres | string list | Comma-separated list of song genres to filter-out results. If missing, defaults to no filtering out.| Optional |
+| moods | string list | Comma-separated list of song moods to filter-out results. If missing, defaults to no filtering out.| Optional |
+| olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
+| newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
+
+**Headers**:
+
+`Authorization: Bearer {accessToken}`
+
+`Accept: application/json`
+
+## ✅ Success Response
+
+**Code**: `200 OK`
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content**:
+
+| Field |   Type  | Description | Condition |
+| --- | --- | --- | --- |
+| count | long | Song genre count. | Always |
+
+**Content example**:
+
+```json
+{
+    "count": 300
+}
+```
+
+## ❌ Error Responses
+
+### 1. Unauthorized
+
+**Code**: `401 UNAUTHORIZED`
+
+**Condition**: If `{accessToken}` is invalid or expired.
+
+### 2. Unprocessable Entity
+
+**Code**: `422 UNPROCESSABLE ENTITY`
+
+**Condition**: If `ownerId` is malformed.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 422,
+    "description": "Unprocessable Entity",
+    "cause": "Invalid UUID string: 123456789"
+}
+```
+
+## See Also
+
+[Post Song (Add New Song)](PostSong)
+
+[Patch Song (Update Song)](PatchSong)
+
+[Get Song](GetSong)
+
+[Get Songs](GetSongs)
+
+[Get Song Count](GetSongCount)
+
+[Delete Song](DeleteSong)
+
+[Request Song Audio Upload](RequestSongAudioUpload)
+
+[Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
+
+[Get Song Genres](GetSongGenres)

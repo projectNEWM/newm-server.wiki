@@ -104,6 +104,8 @@ Removes a Song from a Playlist. Only allowed if the requestor is the Playlist ow
 
 [Get Playlist](GetPlaylist)
 
+[Get Playlist Count](GetPlaylistCount)
+
 [Get Playlists](GetPlaylists)
 
 [Delete Playlist](DeletePlaylist)

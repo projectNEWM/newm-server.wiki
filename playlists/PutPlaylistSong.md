@@ -69,6 +69,8 @@ Allows to add a Song to an existing Playlist.
 
 [Get Playlists](GetPlaylists)
 
+[Get Playlist Count](GetPlaylistCount)
+
 [Delete Playlist](DeletePlaylist)
 
 [Get Playlist Songs](GetPlaylistSongs)

@@ -130,6 +130,8 @@ Allows to get a Song.
 
 [Get Songs](GetSongs)
 
+[Get Song Count](GetSongCount)
+
 [Delete Song](DeleteSong)
 
 [Request Song Audio Upload](RequestSongAudioUpload)
@@ -137,3 +139,5 @@ Allows to get a Song.
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
 [Get Song Genres](GetSongGenres)
+
+[Get Song Genre Count](GetSongGenreCount)

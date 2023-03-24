@@ -105,6 +105,8 @@ Allows to retrive a Playlist.
 
 [Get Playlists](GetPlaylists)
 
+[Get Playlist Count](GetPlaylistCount)
+
 [Delete Playlist](DeletePlaylist)
 
 [Put Playlist Song](PutPlaylistSong)

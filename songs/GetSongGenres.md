@@ -17,9 +17,11 @@ Allows to get Song Genres ordered from most to less common. This endpoint suppor
 | --- | --- | --- | --- |
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
+| phrase | string | Case-insensitive phrase to filter out songs by searching on the `title`, `description`, `credits` and `nftName` fields. If missing, defaults to no filtering out.| Optional |
 | ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
 | ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
 | genres | string list | Comma-separated list of song genres to filter-out results. If missing, defaults to no filtering out.| Optional |
+| moods | string list | Comma-separated list of song moods to filter-out results. If missing, defaults to no filtering out.| Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 
@@ -84,8 +86,12 @@ Allows to get Song Genres ordered from most to less common. This endpoint suppor
 
 [Get Songs](GetSongs)
 
+[Get Song Count](GetSongCount)
+
 [Delete Song](DeleteSong)
 
 [Request Song Audio Upload](RequestSongAudioUpload)
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
+
+[Get Song Genre Count](GetSongGenreCount)
