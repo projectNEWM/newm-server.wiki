@@ -49,10 +49,18 @@ Allows to get Users. This endpoint supports pagination and filtering.
 | firstName | string | User first name. | Only if available |
 | lastName | string | User last name. | Only if available |
 | nickname | string | User nickname. | Only if available |
-| pictureUrl | string | Valid URL of image file. | Only if available |
+| pictureUrl | string | Valid URL of picture image file. | Only if available |
+| bannerUrl | string | Valid URL of banner image file. | Only if available |
+| websiteUrl | string | Valid URL of User personal website. | Only if available |
+| twitterUrl | string | Valid URL of User Twitter account. | Only if available |
+| instagramUrl | string | Valid URL of User Instagram account. | Only if available |
+| location | string | User location. | Only if available |
 | role | string | User role. | Only if available |
 | genre | string | User genre. | Only if available |
 | biography | string | User biography. | Only if available |
+| companyName | string | Company name. | Only if available  |
+| companyLogoUrl | string | Valid URL of company logo image. | Only if available  |
+| companyIpRights | boolean | Indicates if the IP rights belong to the company. | Only if available |
 
 **Content example**:
 

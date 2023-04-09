@@ -34,10 +34,18 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 | firstName | string | User first name. | Optional |
 | lastName | string | User last name. | Optional |
 | nickname | string | User nickname. | Optional |
-| pictureUrl | string | Valid URL of image file. | Optional |
+| pictureUrl | string | Valid URL of picture image file. | Optional |
+| bannerUrl | string | Valid URL of banner image file. | Optional |
+| websiteUrl | string | Valid URL of User personal website. | Optional |
+| twitterUrl | string | Valid URL of User Twitter account. | Optional |
+| instagramUrl | string | Valid URL of User Instagram account. | Optional |
+| location | string | User location. | Optional |
 | role | string | User role. | Optional |
 | genre | string | User genre. | Optional |
 | biography | string | User biography. | Optional |
+| companyName | string | Company name. | Oprional |
+| companyLogoUrl | string | Valid URL of company logo image. | Optional |
+| companyIpRights | boolean | Indicates if the IP rights belong to the company. | Optional |
 | walletAddress | string | User wallet address. | Optional |
 | email | string | Valid email address. | Optional |
 | newPassword | string | Plaintext password. | Optional |
