@@ -62,7 +62,7 @@ Allows to get a song count based on filters.
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
-**Condition**: If `ownerId` is malformed.
+**Condition**: If any of the UUID query parameters is malformed.
 
 **Headers**:
 

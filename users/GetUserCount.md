@@ -59,6 +59,25 @@ Allows to an user count based on filters.
 
 **Condition**: If `{accessToken}` is invalid or expired.
 
+### 2. Unprocessable Entity
+
+**Code**: `422 UNPROCESSABLE ENTITY`
+
+**Condition**: If any of the UUID query parameters is malformed.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 422,
+    "description": "Unprocessable Entity",
+    "cause": "Invalid UUID string: 123456789"
+}
+```
 
 ## See Also
 

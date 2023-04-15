@@ -111,7 +111,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
-**Condition**: If `ownerId` is malformed.
+**Condition**: If any of the UUID query parameters is malformed.
 
 **Headers**:
 

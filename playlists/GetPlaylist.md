@@ -81,7 +81,7 @@ Allows to retrive a Playlist.
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
-**Condition**: If `{playlistId}` is malformed.
+**Condition**: If any of the UUID parameters is malformed.
 
 **Headers**:
 

@@ -60,7 +60,7 @@ Allows to get Song Genres ordered from most to less common. This endpoint suppor
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
-**Condition**: If `ownerId` is malformed.
+**Condition**: If any of the UUID query parameters is malformed.
 
 **Headers**:
 

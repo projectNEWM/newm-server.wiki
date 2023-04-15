@@ -52,6 +52,24 @@ The NEWM Server REST API consists of the following:
 
 [Get Song Genre Count](GetSongGenreCount)
 
+## Collaboration
+
+[Post Collaboration (Add New Collaboration)](PostCollaboration)
+
+[Patch Collaboration (Update Collaboration)](PatchCollaboration)
+
+[Get Collaboration](GetCollaboration)
+
+[Get Collaborations](GetCollaborations)
+
+[Get Collaboration Count](GetCollaborationCount)
+
+[Delete Collaboration](DeleteCollaboration)
+
+[Get Collaborators](GetCollaborators)
+
+[Get Collaborator Count](GetCollaboratorCount)
+
 ## Playlist
 
 [Post Playlist (Add New Playlist)](PostPlaylist)

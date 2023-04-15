@@ -4,7 +4,7 @@ Allows to get a playlist count based on filters.
 
 ## Request
 
-**URLs**: `/v1/playlists`
+**URLs**: `/v1/playlists/count`
 
 **Method**: `GET`
 
@@ -33,15 +33,6 @@ Allows to get a playlist count based on filters.
 **Headers**:
 
 `Content-Type: application/json`
-
-**Content**:
-
-| Field |   Type  | Description | Condition |
-| --- | --- | --- | --- |
-| id | string | UUID of the Playlist. | Always |
-| ownerId | string | UUID of the Playlist owner (creator). | Always |
-| createdAt | string | Date and time when the Playlist was created (ISO-8601 format). | Always |
-| name | string | Playlist name. | Always |
 
 **Content**:
 

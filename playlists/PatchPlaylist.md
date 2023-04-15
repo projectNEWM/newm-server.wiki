@@ -8,7 +8,11 @@ Allows to update an existing Playlist. Only allowed if the requestor is the Play
 
 **Method**: `PATCH`
 
-**Path Parameters**: None
+**Path Parameters**:
+
+| Parameter |   Type  | Description |
+| --- | --- | --- |
+| playlistId | string | UUID of the Playlist to update. |
 
 **Query Parameters**: None
 
