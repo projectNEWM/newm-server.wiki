@@ -13,6 +13,8 @@ Allows login using an OAuth2 provider. Currently supported providers are Google,
 
 `/v1/auth/login/linkedit`
 
+`/v1/auth/login/apple`
+
 **Method**: `POST`
 
 **Path Parameters**: None
@@ -29,7 +31,7 @@ Allows login using an OAuth2 provider. Currently supported providers are Google,
 
 | Field |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| accessToken | string | OAuth2 access token. | Required only if `code` and `redirectUri` not specified. |
+| accessToken | string | OAuth2 access token (refresh token for Apple). | Required only if `code` and `redirectUri` not specified. |
 | code | string | OAuth2 authorization code. | Required only if `accessToken` not specified. |
 | redirectUri | string | OAuth2 redirection URI. | Required only if `accessToken` not specified. |
 
