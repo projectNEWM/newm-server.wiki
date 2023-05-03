@@ -1,6 +1,6 @@
 # Get Collaborations
 
-Allows to retrieve Collaborations. This endpoint supports pagination and filtering. This operation is only allowed when the requestor is the Collaboration owner.
+Allows to retrieve Collaborations. This endpoint supports pagination and filtering. 
 
 ## Request
 
@@ -16,9 +16,10 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
 | --- | --- | --- | --- |
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
+| inbound | boolean | Selects inbound collaborations (requestor is collaborator) or outbound (requestor is owner). Default is `false`.| Optional |
 | ids | string list | Comma-separated list of Collaboration UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
 | songIds | string list | Comma-separated list of Song UUID's to filter-out results. | Optional |
-| emails | string list | Comma-separated list of email addresses of Collaborators to filter-out results. | Optional |
+| statuses | string list | Comma-separated list of Collaboration statuses to filter-out results. | Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 
@@ -48,7 +49,7 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
 | role | string | Collaborator role. | Only if available |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Only if available |
 | credited | boolean | Indicates whether or not the Collaboration has been credited to the Collaborator. | Always |
-| accepted | boolean | Indicates whether or not the Collaboration has been accepted by the Collaborator. | Always |
+| status | string | Collaboation status. Valid values are: *Editing*, *Waiting*, *Accepted* &  *Rejected* | Always |
 
 **Content example**:
 
@@ -62,7 +63,7 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
         "role": "Composer",
         "royaltyRate": 10.5,
         "credited": true,
-        "accepted": false
+        "status":"Waiting"
     },
     {
         "id": "5cd11788-4cc1-4768-b4fa-4c0f519a94c5",
@@ -73,7 +74,7 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
         "role": "Backup Singer",
         "royaltyRate": 3.1,
         "credited": false,
-        "accepted": true
+        "status":"Accepted"
     }
 ]
 ```
@@ -116,6 +117,8 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
 [Get Collaboration Count](GetCollaborationCount)
 
 [Delete Collaboration](DeleteCollaboration)
+
+[Reply Collaboration](ReplyCollaboration)
 
 [Get Collaborators](GetCollaborators)
 

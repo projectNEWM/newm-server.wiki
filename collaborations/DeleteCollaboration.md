@@ -1,6 +1,6 @@
 # Delete Collaboration
 
-Deletes an existing Collaboration. This operation is only allowed when the requestor is the Collaboration owner and the underlying Song's `mintingStatus` is  `Undistributed`.
+Deletes an existing Collaboration. This operation is only allowed when the requestor is the Collaboration owner and the `status` is  `Editing`.
 
 ## Request
 
@@ -79,7 +79,7 @@ Deletes an existing Collaboration. This operation is only allowed when the reque
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
-**Condition**: If `{collaborationId}` is malformed or operation attempted when  `mintingStatus` is other than`Undistributed`.
+**Condition**: If `{collaborationId}` is malformed or operation attempted when  `status` is other than`Editing`.
 
 **Headers**:
 
@@ -106,6 +106,8 @@ Deletes an existing Collaboration. This operation is only allowed when the reque
 [Get Collaborations](GetCollaborations)
 
 [Get Collaboration Count](GetCollaborationCount)
+
+[Reply Collaboration](ReplyCollaboration)
 
 [Get Collaborators](GetCollaborators)
 

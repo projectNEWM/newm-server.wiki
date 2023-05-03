@@ -64,4 +64,6 @@ Allows to retrieve the Collaborators count of the requester songs.
 
 [Delete Collaboration](DeleteCollaboration)
 
+[Reply Collaboration](ReplyCollaboration)
+
 [Get Collaborators](GetCollaborators)

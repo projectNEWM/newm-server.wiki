@@ -143,6 +143,8 @@ Allows to add a new Collaboration. This operation is only allowed when the reque
 
 [Delete Collaboration](DeleteCollaboration)
 
+[Reply Collaboration](ReplyCollaboration)
+
 [Get Collaborators](GetCollaborators)
 
 [Get Collaborator Count](GetCollaboratorCount)

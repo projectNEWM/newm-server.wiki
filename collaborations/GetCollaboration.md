@@ -1,6 +1,6 @@
 # Get Collaboration
 
-Allows to retrive a Collaboration. This operation is only allowed when the requestor is the Collaboration owner.
+Allows to retrive a Collaboration. This operation is only allowed when the requestor is the Collaboration owner or the collaborator.
 
 ## Request
 
@@ -41,7 +41,7 @@ Allows to retrive a Collaboration. This operation is only allowed when the reque
 | role | string | Collaborator role. | Only if available |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Only if available |
 | credited | boolean | Indicates whether or not the Collaboration has been credited to the Collaborator. | Always |
-| accepted | boolean | Indicates whether or not the Collaboration has been accepted by the Collaborator. | Always |
+| status | string | Collaboation status. Valid values are: *Editing*, *Waiting*, *Accepted* & *Rejected* | Always |
 
 **Content example**:
 
@@ -54,7 +54,7 @@ Allows to retrive a Collaboration. This operation is only allowed when the reque
     "role": "Composer",
     "royaltyRate": 10.5,
     "credited": true,
-    "accepted": true
+    "status": "Accepted"
 }
 ```
 
@@ -66,7 +66,28 @@ Allows to retrive a Collaboration. This operation is only allowed when the reque
 
 **Condition**: If `{accessToken}` is invalid or expired.
 
-### 2. Not Found
+### 2. Forbidden
+
+**Code**: `403 FORBIDDEN`
+
+**Condition**: If the requestor is not the Song owner or collaborator.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 403,
+    "description": "Forbidden",
+    "cause": "Operation allowed only by owner or collaborator"
+}
+```
+
+
+### 3. Not Found
 
 **Code**: `404 NOT FOUND`
 
@@ -86,7 +107,7 @@ Allows to retrive a Collaboration. This operation is only allowed when the reque
 }
 ```
 
-### 3. Unprocessable Entity
+### 4. Unprocessable Entity
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
@@ -117,6 +138,8 @@ Allows to retrive a Collaboration. This operation is only allowed when the reque
 [Get Collaboration Count](GetCollaborationCount)
 
 [Delete Collaboration](DeleteCollaboration)
+
+[Reply Collaboration](ReplyCollaboration)
 
 [Get Collaborators](GetCollaborators)
 

@@ -66,6 +66,8 @@ The NEWM Server REST API consists of the following:
 
 [Delete Collaboration](DeleteCollaboration)
 
+[Reply Collaboration](ReplyCollaboration)
+
 [Get Collaborators](GetCollaborators)
 
 [Get Collaborator Count](GetCollaboratorCount)

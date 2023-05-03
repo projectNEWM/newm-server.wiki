@@ -88,5 +88,7 @@ Allows to retrieve Collaborators to the requester songs. This endpoint supports 
 
 [Delete Collaboration](DeleteCollaboration)
 
+[Reply Collaboration](ReplyCollaboration)
+
 [Get Collaborator Count](GetCollaboratorCount)
 

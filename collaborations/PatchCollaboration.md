@@ -1,6 +1,6 @@
 # Patch Collaboration
 
-Allows to update an existing Song Collaboration. This operation is only allowed when the requestor is the Collaboration owner and the Song's `mintingStatus` is  `Undistributed`.
+Allows to update an existing Song Collaboration. This operation is only allowed when the requestor is the Collaboration owner and the `status` is `Editing`.
 
 ## Request
 
@@ -97,7 +97,7 @@ Allows to update an existing Song Collaboration. This operation is only allowed 
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
-**Condition**: If any field is malformed, exceeds maximum length allowed or operation attempted when  `mintingStatus` is other than`Undistributed`. 
+**Condition**: If any field is malformed, exceeds maximum length allowed or operation attempted when  `status` is other than`Editing `. 
 
 **Headers**:
 
@@ -109,7 +109,7 @@ Allows to update an existing Song Collaboration. This operation is only allowed 
 {
     "code": 422,
     "description": "Unprocessable Entity",
-    "cause": "Operation only allowed when mintingStatus = Undistributed"
+    "cause": "Operation only allowed when status = Editing"
 }
 ```
 
@@ -124,6 +124,8 @@ Allows to update an existing Song Collaboration. This operation is only allowed 
 [Get Collaboration Count](GetCollaborationCount)
 
 [Delete Collaboration](DeleteCollaboration)
+
+[Reply Collaboration](ReplyCollaboration)
 
 [Get Collaborators](GetCollaborators)
 
