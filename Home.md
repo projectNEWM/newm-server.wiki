@@ -16,7 +16,7 @@ The NEWM Server REST API consists of the following:
 
 ## User
 
-[Put User (Add New User)](PutUser)
+[Post User (Add New User)](PostUser)
 
 [Patch User (Update User)](PatchUser)
 

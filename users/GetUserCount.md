@@ -81,7 +81,7 @@ Allows to an user count based on filters.
 
 ## See Also
 
-[Put User (Add New User)](PutUser)
+[Post User (Add New User)](PostUser)
 
 [Patch User (Update User)](PatchUser)
 

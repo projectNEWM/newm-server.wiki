@@ -130,7 +130,7 @@ Allows to get an User.
 
 ## See Also
 
-[Put User (Add New User)](PutUser)
+[Post User (Add New User)](PostUser)
 
 [Patch User (Update User)](PatchUser)
 

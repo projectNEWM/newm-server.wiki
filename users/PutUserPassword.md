@@ -106,7 +106,7 @@ Allows to put (reset) the User password.
 ```
 ## See Also
 
-[Put User (Add New User)](PutUser)
+[Post User (Add New User)](PostUser)
 
 [Patch User (Update User)](PatchUser)
 

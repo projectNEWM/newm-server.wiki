@@ -168,7 +168,7 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 ```
 ## See Also
 
-[Put User (Add New User)](PutUser)
+[Post User (Add New User)](PostUser)
 
 [Get User](GetUser)
 

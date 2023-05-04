@@ -118,7 +118,7 @@ Allows to get Users. This endpoint supports pagination and filtering.
 
 ## See Also
 
-[Put User (Add New User)](PutUser)
+[Post User (Add New User)](PostUser)
 
 [Patch User (Update User)](PatchUser)
 

@@ -46,7 +46,7 @@ Deletes an existing User. Only allowed if the requestor is the same as the targe
 
 ## See Also
 
-[Put User (Add New User)](PutUser)
+[Post User (Add New User)](PostUser)
 
 [Patch User (Update User)](PatchUser)
 

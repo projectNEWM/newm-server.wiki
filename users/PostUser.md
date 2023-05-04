@@ -1,4 +1,4 @@
-# Put User
+# Post User
 
 Allows to add new User.
 
@@ -7,7 +7,7 @@ Allows to add new User.
 
 **URL**: `/v1/users`
 
-**Method**: `PUT`
+**Method**: `POST`
 
 **Path Parameters**: None
 
@@ -63,9 +63,25 @@ Allows to add new User.
 
 ## ✅ Success Response
 
-**Code**: `204 NO CONTENT`
+**Code**: `200 OK`
 
-**Headers**: None
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content**:
+
+| Field |   Type  | Description | Condition |
+| --- | --- | --- | --- |
+| userId | string | UUID of the added User. | Always |
+
+**Content example**:
+
+```json
+{
+    "userId": "7bd2862f-8deb-4814-8943-156d9dab80dd"
+}
+```
 
 ## ❌ Error Responses
 
