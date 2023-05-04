@@ -42,13 +42,22 @@ Allows to get a Song.
 | genres | string array | Song genres. | Always |
 | moods | string array | Song moods. | Only if available |
 | coverArtUrl | string | Valid URL of cover art picture file. | Only if available |
+| lyricsUrl | string | Valid URL of song lyrics file. | Only if available |
 | description | string | Song description. | Only if available |
-| credits | string | Song production credits. | Only if available |
+| album | string | Song album. | Only if available |
+| track | integer | Song track. | Only if available |
+| language | string | Song language. | Only if available |
+| copyrights | string | Song copyrights. | Only if available |
+| parentalAdvisory | string | Song parental advisory. | Only if available |
+| isrc | string | International Standard Recording Code (ISRC). | Only if available |
+| iswc | string | International Standard Musical Work Code (ISWC). | Only if available |
+| ipis | string array | Interested Party Information (IPIS) Numbers. | Only if available |
+| releaseDate | string | Song release date (ISO-8601 format) | Only if available |
 | duration | integer | Song duration in milliseconds. | Only if available |
 | streamUrl | string | Song streaming URL. | Only if available |
 | nftPolicyId | string | Song NFT Policy ID. | Only if available |
 | nftName | string | Song NFT Name. | Only if available |
-| mintingStatus | string | Song minting status. Valid values are: *Undistributed*, *StreamTokenAgreementApproved*, *MintingPaymentRequested*, *MintingPaymentReceived*, *ReadyToDistribute*, *SubmittedForDistribution*, *Distributed*, *Declined*, *Pending* &  *Minted* | Always |
+| mintingStatus | string | Song minting status. Valid values are: *Undistributed*, *StreamTokenAgreementApproved*, *MintingPaymentRequested*, *MintingPaymentReceived*, *AwaitingCollaboratorApproval*, *ReadyToDistribute*, *SubmittedForDistribution*, *Distributed*, *Declined*, *Pending* &  *Minted* | Always |
 | marketplaceStatus | string | Song marketplace status. Valid valid values are: *NotSelling* & *Selling*. | Always |
 
 **Content example**:
@@ -61,13 +70,12 @@ Allows to get a Song.
     "title": "Blinding Lights",
     "genres": ["Synthwave", "Synthpop"],
     "moods": ["Cool", "Upbeat"],
-    "coverArtUrl": "https://somewebsite/weeknd-cover.png",
+    "coverArtUrl": "https://www.example.com/bindinglights/cover.png",
+    "lyricsUrl": "https://www.example.com/bindinglights/lyrics.txt",
     "description": "Song by The Weeknd",
-    "credits": "Produced by Max Martin and Oscar Holter",
-    "description": "Song by The Weeknd",
-    "credits": "Produced by Max Martin and Oscar Holter",
+    "copyrights": "Copyrights © 2023 The Weeknd"
     "duration": 132202,    
-    "streamUrl": "https://www.example.com/blinding_lights.m4a",
+    "streamUrl": "https://www.example.com/bindinglights/blinding_lights.m4a",
     "nftPolicyId": "11123344555",
     "nftPolicyName": "Blinding Lights NFT",
     "mintingStatus": "Minted",

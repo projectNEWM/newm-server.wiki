@@ -29,15 +29,18 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 | title | string | Song title. | Optional |
 | genres | string array | Song genres. | Optional |
 | moods | string array | Song moods. | Optional |
-| coverArtUrl | string | Valid URL of covert art picture file. | Optional |
+| coverArtUrl | string | Valid URL of cover art picture file. | Optional |
+| lyricsUrl | string | Valid URL of song lyrics file. | Optional |
 | description | string | Song description. | Optional |
-| credits | string | Song production credits. | Optional |
-| duration | integer | Song duration in milliseconds. This field is automatically updated after the song audio file is uploaded. | Optional |
-| streamUrl | string | Song streaming URL. This field is automatically updated after the song audio file is uploaded. | Optional |
-| nftPolicyId | string | Song NFT Policy ID. | Optional |
-| nftName | string | Song NFT Name. | Optional |
-| mintingStatus | string | Song minting status. Valid values are: *Undistributed*, *StreamTokenAgreementApproved*, *MintingPaymentRequested*, *MintingPaymentReceived*, *ReadyToDistribute*, *SubmittedForDistribution*, *Distributed*, *Declined*, *Pending* &  *Minted* | Optional |
-| marketplaceStatus | string | Song marketplace status. Valid valid values are: *NotSelling* & *Selling*. | Optional |
+| album | string | Song album. | Optional |
+| track | integer | Song track. | Optional |
+| language | string | Song language. | Optional |
+| copyrights | string | Song copyrights. | Optional |
+| parentalAdvisory | string | Song parental advisory. | Optional |
+| isrc | string | International Standard Recording Code (ISRC). | Optional |
+| iswc | string | International Standard Musical Work Code (ISWC). | Optional |
+| ipis | string array | Interested Party Information (IPIS) Numbers. | Optional |
+| releaseDate | string | Song release date (ISO-8601 format) | Optional |
 
 **Content example**:
 
@@ -45,9 +48,11 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 {
     "title": "Blinding Lights",
     "genres": ["Synthwave", "Synthpop"],
-    "coverArtUrl": "https://somewebsite/weeknd-cover.png",
+    "moods": ["Cool", "Upbeat"],
+    "coverArtUrl": "https://www.example.com/bindinglights/cover.png",
+    "lyricsUrl": "https://www.example.com/bindinglights/lyrics.txt",
     "description": "Song by The Weeknd",
-    "credits": "Produced by Max Martin and Oscar Holter"
+    "copyrights": "Copyrights © 2023 The Weeknd"
 }
 ```
 
