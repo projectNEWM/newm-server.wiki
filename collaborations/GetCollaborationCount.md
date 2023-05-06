@@ -14,8 +14,6 @@ Allows to get a Collaboration count based on filters.
 
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
-| limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
 | inbound | boolean | Selects inbound collaborations (requestor is collaborator) or outbound (requestor is owner). Default is `false`.| Optional |
 | ids | string list | Comma-separated list of Collaboration UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
 | songIds | string list | Comma-separated list of Song UUID's to filter-out results. | Optional |

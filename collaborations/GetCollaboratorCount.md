@@ -10,8 +10,12 @@ Allows to retrieve the Collaborators count of the requester songs.
 
 **Path Parameters**: None
 
-**Query Parameters**: None
+**Query Parameters**:
 
+| Parameter |   Type  | Description | Requirement Type |
+| --- | --- | --- | --- |
+| phrase | string | Case-insensitive phrase to filter out collaborators by searching on the `email`, `user.firstName` and `user.lastName` fields. If missing, defaults to no filtering out.| Optional |
+| songIds | string list | Comma-separated list of Song UUID's to filter-out collaborators. | Optional |
 
 **Headers**:
 
