@@ -1,6 +1,6 @@
 # Login using OAuth
 
-Allows login using an OAuth2 provider. Currently supported providers are Google, Facebook and Linked-In OAuth2. Login can be done by using OAuth2 access token or OAuth2 authorization code and redirect URI. On success, provides a JWT access token that can be used to access protected resources and a refresh token.
+Allows login using an OAuth2 provider. Currently, supported providers are Google, Facebook, Linked-In and Apple OAuth2. Depending on the provider, login can be done by using OAuth2 access token, ID token or authorization code with optional redirect URI. On success, this API call provides a JWT access token that can be used to access protected resources and a refresh token.
 
 
 ## Request
@@ -31,15 +31,23 @@ Allows login using an OAuth2 provider. Currently supported providers are Google,
 
 | Field |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| accessToken | string | OAuth2 access token (refresh token for Apple). | Required only if `code` and `redirectUri` not specified. |
-| code | string | OAuth2 authorization code. | Required only if `accessToken` not specified. |
-| redirectUri | string | OAuth2 redirection URI. | Required only if `accessToken` not specified. |
+| accessToken | string | OAuth2 access token (hex-string encoded). Currently, not suppported for Apple. | Required only if `idToken ` and `code ` not specified. |
+| idToken | string | OAuth2 ID token (hex-string encoded). Currently, only suppported for Apple. | Required only if `accessToken ` and `code` not specified. |
+| code | string | OAuth2 authorization code (hex-string encoded). | Required only if `accessToken ` and `idToken ` not specified. |
+| redirectUri | string | OAuth2 redirection URI. | Required only if `accessToken ` and `idToken ` not specified. Some mobile clients don't require it (check Client SDK documentation) |
 
 **Content example (using OAuth2 access token)**:
 
 ```json
 {
     "accessToken": "93144b288eb1fdccbe46d6fc0f241a51766ecd3d"
+}
+```
+**Content example (using OAuth2 ID token)**:
+
+```json
+{
+    "idToken": "5677b288eb1fdccbe46d6fc0f241a51766sht3"
 }
 ```
 **Content example (using OAuth2 authorization code & redirect URI)**:
@@ -82,7 +90,7 @@ Allows login using an OAuth2 provider. Currently supported providers are Google,
 
 **Code**: `400 BAD REQUEST`
 
-**Condition**: If missing `accessToken` and `code` or `redirectUri`.
+**Condition**: If missing `accessToken`, `idToken` and `code`.
 
 **Headers**:
 
@@ -94,11 +102,31 @@ Allows login using an OAuth2 provider. Currently supported providers are Google,
 {
     "code": 400,
     "description": "Bad Request",
-    "cause": "missing redirectUri"
+    "cause": "missing code"
 }
 ```
 
-### 2. Conflict
+### 2. Unauthorized
+
+**Code**: `401 UNAUTHORIZED`
+
+**Condition**: If any of `accessToken`, `idToken` or `code` is invalid or expired.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 401,
+    "description": "Unauthorized",
+    "cause": "Verification failed: accessToken is expired"
+}
+```
+
+### 3. Conflict
 
 **Code**: `409 CONFLICT`
 
@@ -113,7 +141,7 @@ Allows login using an OAuth2 provider. Currently supported providers are Google,
 ```json
 {
     "code": 409,
-    "description": "Conclict",
+    "description": "Conflict",
     "cause": "Already exists: john.doe@gmail.com"
 }
 ```
