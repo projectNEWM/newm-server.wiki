@@ -41,6 +41,7 @@ Allows to retrive a Collaboration. This operation is only allowed when the reque
 | role | string | Collaborator role. | Only if available |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Only if available |
 | credited | boolean | Indicates whether or not the Collaboration has been credited to the Collaborator. | Always |
+| featured | boolean | Indicates whether or this Collaboration is for a featured Collaborator. | Always |
 | status | string | Collaboation status. Valid values are: *Editing*, *Waiting*, *Accepted* & *Rejected* | Always |
 
 **Content example**:
@@ -54,6 +55,7 @@ Allows to retrive a Collaboration. This operation is only allowed when the reque
     "role": "Composer",
     "royaltyRate": 10.5,
     "credited": true,
+    "featured": true,
     "status": "Accepted"
 }
 ```

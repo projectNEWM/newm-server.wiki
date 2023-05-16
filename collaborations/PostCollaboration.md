@@ -27,6 +27,7 @@ Allows to add a new Collaboration. This operation is only allowed when the reque
 | role | string | Collaborator role. | Optional |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Optional |
 | credited | boolean | Indicates whether or this Collaboration shoud be credited to the Collaborator. | Optional |
+| featured | boolean | Indicates whether or this Collaboration is for a featured Collaborator. | Optional |
 
 
 
@@ -38,7 +39,8 @@ Allows to add a new Collaboration. This operation is only allowed when the reque
     "email": "john.doe@email.com",
     "role": "Composer",
     "royaltyRate": 10.5,
-    "credited": true
+    "credited": true,
+    "featured": true
 }
 ```
 
@@ -111,7 +113,27 @@ Allows to add a new Collaboration. This operation is only allowed when the reque
 }
 ```
 
-### 4. Unprocessable Entity
+### 4. Conflict
+
+**Code**: `409 CONFLICT`
+
+**Condition**: If `email` was already used in another collaboration on the same song.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 409,
+    "description": "Conflict",
+    "cause": "Collaboration already exists: songId = a1031b4b-144e-4b97-93aa-d58e2c5c245f, email = john.doe@gmail.com"
+}
+```
+
+### 5. Unprocessable Entity
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 

@@ -49,6 +49,7 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
 | role | string | Collaborator role. | Only if available |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Only if available |
 | credited | boolean | Indicates whether or not the Collaboration has been credited to the Collaborator. | Always |
+| featured | boolean | Indicates whether or this Collaboration is for a featured Collaborator. | Always |
 | status | string | Collaboation status. Valid values are: *Editing*, *Waiting*, *Accepted* &  *Rejected* | Always |
 
 **Content example**:
@@ -63,17 +64,18 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
         "role": "Composer",
         "royaltyRate": 10.5,
         "credited": true,
+        "featured": false,
         "status":"Waiting"
     },
     {
         "id": "5cd11788-4cc1-4768-b4fa-4c0f519a94c5",
-        "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "createdAt": "2022-05-22T20:46:46.738741",
         "songId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "email": "jane.doe@email.com",
         "role": "Backup Singer",
         "royaltyRate": 3.1,
         "credited": false,
+        "featured": true,
         "status":"Accepted"
     }
 ]

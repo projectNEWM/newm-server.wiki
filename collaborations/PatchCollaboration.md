@@ -26,7 +26,8 @@ Allows to update an existing Song Collaboration. This operation is only allowed 
 | email | string | Email of the Collaborator. | Optional |
 | role | string | Collaborator role. | Optional |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Optional |
-| credited | boolean | Indicates whether or not the Collaboration shoud be credited to the Collaborator. | Optional |
+| credited | boolean | Indicates whether or not the Collaboration should be credited to the Collaborator. | Optional |
+| featured | boolean | Indicates whether or this Collaboration is for a featured Collaborator. | Optional |
 
 **Content example**:
 
@@ -35,7 +36,8 @@ Allows to update an existing Song Collaboration. This operation is only allowed 
     "email": "john.doe@email.com",
     "role": "Composer",
     "royaltyRate": 10.5,
-    "credited": true
+    "credited": true,
+    "featured": true
 }
 ```
 
@@ -92,8 +94,27 @@ Allows to update an existing Song Collaboration. This operation is only allowed 
     "cause": "Entity CollaborationEntity, id=d0907e3d-a9a7-43b1-93dc-f3b0ee929021 not found in the database"
 }
 ```
+### 4. Conflict
 
-### 4. Unprocessable Entity
+**Code**: `409 CONFLICT`
+
+**Condition**: If `email` was already used in another collaboration on the same song.
+
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 409,
+    "description": "Conflict",
+    "cause": "Collaboration already exists: songId = a1031b4b-144e-4b97-93aa-d58e2c5c245f, email = john.doe@gmail.com"
+}
+```
+
+### 5. Unprocessable Entity
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
