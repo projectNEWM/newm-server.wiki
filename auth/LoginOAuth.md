@@ -126,25 +126,6 @@ Allows login using an OAuth2 provider. Currently, supported providers are Google
 }
 ```
 
-### 3. Conflict
-
-**Code**: `409 CONFLICT`
-
-**Condition**: If the user email is already registered for login using a different OAuth provider or login using password.
-
-**Headers**:
-
-`Content-Type: application/json`
-
-**Content example**:
-
-```json
-{
-    "code": 409,
-    "description": "Conflict",
-    "cause": "Already exists: john.doe@gmail.com"
-}
-```
 
 ## See Also
 
