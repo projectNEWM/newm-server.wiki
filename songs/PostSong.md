@@ -34,6 +34,8 @@ Allows to add a new Song.
 | language | string | Song language. | Optional |
 | copyrights | string | Song copyrights. | Optional |
 | parentalAdvisory | string | Song parental advisory. | Optional |
+| barcodeType | string | Song barcode type. Valid values are: *Upc* and *Ean*. | Optional |
+| barcodeNumber | string | Song barcode number.| Optional |
 | isrc | string | International Standard Recording Code (ISRC). | Optional |
 | iswc | string | International Standard Musical Work Code (ISWC). | Optional |
 | ipis | string array | Interested Party Information (IPIS) Numbers. | Optional |

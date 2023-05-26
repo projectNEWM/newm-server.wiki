@@ -49,6 +49,8 @@ Allows to get a Song.
 | language | string | Song language. | Only if available |
 | copyrights | string | Song copyrights. | Only if available |
 | parentalAdvisory | string | Song parental advisory. | Only if available |
+| barcodeType | string | Song barcode type. Valid values are: *Upc* and *Ean*. | Only if available |
+| barcodeNumber | string | Song barcode number.| Only if available |
 | isrc | string | International Standard Recording Code (ISRC). | Only if available |
 | iswc | string | International Standard Musical Work Code (ISWC). | Only if available |
 | ipis | string array | Interested Party Information (IPIS) Numbers. | Only if available |
