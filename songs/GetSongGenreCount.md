@@ -20,6 +20,7 @@ Allows to get the song genre count based on filters.
 | ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
 | genres | string list | Comma-separated list of song genres to filter-out results. If missing, defaults to no filtering out.| Optional |
 | moods | string list | Comma-separated list of song moods to filter-out results. If missing, defaults to no filtering out.| Optional |
+| mintingStatuses | string list | Comma-separated list of song Song minting statuses to filter-out results. If missing, defaults to no filtering out.| Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 
