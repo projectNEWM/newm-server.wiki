@@ -96,6 +96,8 @@ The NEWM Server REST API consists of the following:
 
 [Post Cardano Cli key to save in DB](CardanoKey)
 
+[Post Submit Transaction](SubmitTransaction)
+
 ## Cloudinary
 
 [Request Cloudinary Signature](RequestCloudinarySignature)
