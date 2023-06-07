@@ -92,6 +92,10 @@ The NEWM Server REST API consists of the following:
 
 [Delete Playlist Song](DeletePlaylistSong)
 
+## Cardano
+
+[Post Cardano Cli key to save in DB](CardanoKey)
+
 ## Cloudinary
 
 [Request Cloudinary Signature](RequestCloudinarySignature)
