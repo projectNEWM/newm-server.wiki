@@ -49,12 +49,13 @@ Allows to get a Song.
 | language | string | Song language. | Only if available |
 | copyrights | string | Song copyrights. | Only if available |
 | parentalAdvisory | string | Song parental advisory. | Only if available |
-| barcodeType | string | Song barcode type. Valid values are: *Upc* and *Ean*. | Only if available |
+| barcodeType | string | Song barcode type. Valid values are: *Upc*, *Ean* and *Jan*. | Only if available |
 | barcodeNumber | string | Song barcode number.| Only if available |
 | isrc | string | International Standard Recording Code (ISRC). | Only if available |
 | iswc | string | International Standard Musical Work Code (ISWC). | Only if available |
 | ipis | string array | Interested Party Information (IPIS) Numbers. | Only if available |
 | releaseDate | string | Song release date (ISO-8601 format) | Only if available |
+| publicationDate | string | Song publication date (ISO-8601 format) | Only if available |
 | duration | integer | Song duration in milliseconds. | Only if available |
 | streamUrl | string | Song streaming URL. | Only if available |
 | nftPolicyId | string | Song NFT Policy ID. | Only if available |
