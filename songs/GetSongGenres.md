@@ -1,6 +1,6 @@
 # Get Song Genres
 
-Allows to get Song Genres ordered from most to less common. This endpoint supports pagination and filtering.
+Allows to get Song Genres. This endpoint supports pagination and filtering.
 
 
 ## Request
@@ -17,6 +17,7 @@ Allows to get Song Genres ordered from most to less common. This endpoint suppor
 | --- | --- | --- | --- |
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
+| sortOrder | string | Sort order of the results based on the song count. Valid values are **desc** (most songs first) and **asc** (fewest songs first). Default is **desc**.  | Optional |
 | phrase | string | Case-insensitive phrase to filter out songs by searching on the `title`, `description`, `credits` and `nftName` fields. If missing, defaults to no filtering out.| Optional |
 | ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
 | ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
