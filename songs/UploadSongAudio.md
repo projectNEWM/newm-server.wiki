@@ -1,6 +1,6 @@
-# Request Song Audio Upload
+# Upload Song Audio
 
-Allows to request uploading the Song audio file.
+Allows uploading the Song audio file.
 
 
 ## Request
@@ -22,22 +22,10 @@ Allows to request uploading the Song audio file.
 
 `Authorization: Bearer {accessToken}`
 
-`Content-Type: application/json`
 
-**Content**:
+**Content**: 
 
-| Field |   Type  | Description | Requirement Type |
-| --- | --- | --- | --- |
-| fileName | string | Audio file name. | Required |
-
-
-**Content example**:
-
-```json
-{
-    "fileName": "blinding_lights.m4a"
-}
-```
+*Audio file binary content*
 
 ## ✅ Success Response
 
@@ -51,13 +39,21 @@ Allows to request uploading the Song audio file.
 
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
-| uploadUrl | string | URL to upload the audio file. | Always |
+| url | string | URL of the uploaded audio file. | Always |
+| mimeType | string | The detected MIME type of the uploaded audio file. | Always |
+| fileSize | integer | The size in bytes of the uploaded audio file. | Always |
+| duration | integer | The duration in seconds of the uploaded audio file. | Always |
+| sampleRate | integer | The sample rate in Hz of the uploaded audio file. | Always |
 
 **Content example**:
 
 ```json
 {
-    "uploadUrl": "https://www.example.com/blinding_lights.m4a?signature=12345678"
+	"url": "s3://newm-audio/e377f5f9-4265-4af0-8636-1348fce7e693/audio.aiff",
+	"mimeType": "audio/x-aiff",
+	"fileSize": 5319693,
+	"duration": 133,
+	"sampleRate": 44100
 }
 ```
 
@@ -113,7 +109,7 @@ Allows to request uploading the Song audio file.
 
 **Code**: `422 UNPROCESSABLE ENTITY`
 
-**Condition**: If `{songId}` is malformed.
+**Condition**: If the audio file doesnt meet any of the requirememts for file size, supported MIME type, duration or sample rate.
 
 **Headers**:
 
@@ -125,7 +121,7 @@ Allows to request uploading the Song audio file.
 {
     "code": 422,
     "description": "Unprocessable Entity",
-    "cause": "Invalid UUID string: 123456789"
+    "cause": "Duration is too short: 25 secs"
 }
 ```
 

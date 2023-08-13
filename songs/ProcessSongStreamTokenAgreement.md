@@ -129,6 +129,6 @@ Allows to request processing (acceptance or decline) of a Song's Stream Token Ag
 
 [Get Song Genres](GetSongGenres)
 
-[Request Song Audio Upload](RequestSongAudioUpload)
+[Upload Song Audio](UploadSongAudio)
 
 [Get Song Genre Count](GetSongGenreCount)

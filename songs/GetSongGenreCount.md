@@ -94,7 +94,7 @@ Allows to get the song genre count based on filters.
 
 [Delete Song](DeleteSong)
 
-[Request Song Audio Upload](RequestSongAudioUpload)
+[Upload Song Audio](UploadSongAudio)
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 

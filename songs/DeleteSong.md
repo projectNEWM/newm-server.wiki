@@ -107,7 +107,7 @@ Deletes an existing Song. Only allowed if the requestor is the Song owner.
 
 [Patch Song](PatchSong)
 
-[Request Song Audio Upload](RequestSongAudioUpload)
+[Upload Song Audio](UploadSongAudio)
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 

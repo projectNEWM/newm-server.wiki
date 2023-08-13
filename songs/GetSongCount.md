@@ -91,7 +91,7 @@ Allows to get a song count based on filters.
 
 [Delete Song](DeleteSong)
 
-[Request Song Audio Upload](RequestSongAudioUpload)
+[Upload Song Audio](UploadSongAudio)
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 

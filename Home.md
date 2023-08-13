@@ -44,7 +44,7 @@ The NEWM Server REST API consists of the following:
 
 [Delete Song](DeleteSong)
 
-[Request Song Audio Upload](RequestSongAudioUpload)
+[Upload Song Audio](UploadSongAudio)
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 

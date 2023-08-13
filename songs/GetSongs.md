@@ -155,7 +155,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 
 [Delete Song](DeleteSong)
 
-[Request Song Audio Upload](RequestSongAudioUpload)
+[Upload Song Audio](UploadSongAudio)
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
