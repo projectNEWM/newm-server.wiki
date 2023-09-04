@@ -47,7 +47,10 @@ Allows to get a Song.
 | album | string | Song album. | Only if available |
 | track | integer | Song track. | Only if available |
 | language | string | Song language. | Only if available |
-| copyrights | string | Song copyrights. | Only if available |
+| compositionCopyrightOwner | string | Song composition copyright owner. | Only if available |
+| compositionCopyrightYear | integer | Song composition copyright year. | Only if available |
+| phonographicCopyrightOwner | string | Song phonographic copyright owner. | Only if available |
+| phonographicCopyrightYear | integer | Song phonographic copyright year. | Only if available |
 | parentalAdvisory | string | Song parental advisory. | Only if available |
 | barcodeType | string | Song barcode type. Valid values are: *Upc*, *Ean* and *Jan*. | Only if available |
 | barcodeNumber | string | Song barcode number.| Only if available |
@@ -76,7 +79,8 @@ Allows to get a Song.
     "coverArtUrl": "https://www.example.com/bindinglights/cover.png",
     "lyricsUrl": "https://www.example.com/bindinglights/lyrics.txt",
     "description": "Song by The Weeknd",
-    "copyrights": "Copyrights © 2023 The Weeknd"
+    "compositionCopyrightOwner": "© The Weeknd",
+    "compositionCopyrightYear": 2022
     "duration": 132202,    
     "streamUrl": "https://www.example.com/bindinglights/blinding_lights.m4a",
     "nftPolicyId": "11123344555",

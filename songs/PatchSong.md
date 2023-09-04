@@ -35,7 +35,10 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 | album | string | Song album. | Optional |
 | track | integer | Song track. | Optional |
 | language | string | Song language. | Optional |
-| copyrights | string | Song copyrights. | Optional |
+| compositionCopyrightOwner | string | Song composition copyright owner. | Optional |
+| compositionCopyrightYear | integer | Song composition copyright year. | Optional |
+| phonographicCopyrightOwner | string | Song phonographic copyright owner. | Optional |
+| phonographicCopyrightYear | integer | Song phonographic copyright year. | Optional |
 | parentalAdvisory | string | Song parental advisory. | Optional |
 | barcodeType | string | Song barcode type. Valid values are: *Upc* and *Ean*. | Optional |
 | barcodeNumber | string | Song barcode number.| Optional |
@@ -53,8 +56,7 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
     "moods": ["Cool", "Upbeat"],
     "coverArtUrl": "https://www.example.com/bindinglights/cover.png",
     "lyricsUrl": "https://www.example.com/bindinglights/lyrics.txt",
-    "description": "Song by The Weeknd",
-    "copyrights": "Copyrights © 2023 The Weeknd"
+    "description": "Song by The Weeknd"
 }
 ```
 
