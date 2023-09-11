@@ -70,7 +70,8 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
 | streamUrl | string | Song streaming URL. | Only if available |
 | nftPolicyId | string | Song NFT Policy ID. | Only if available |
 | nftName | string | Song NFT Name. | Only if available |
-| mintingStatus | string | Song minting status. Valid values are: *Undistributed*, *StreamTokenAgreementApproved*, *MintingPaymentRequested*, *MintingPaymentReceived*, *AwaitingCollaboratorApproval*, *ReadyToDistribute*, *SubmittedForDistribution*, *Distributed*, *Declined*, *Pending* &  *Minted* | Always |
+| audioEncodingStatus | string | Song audio encoding status. Valid values are: *NotStarted*, *Started*, *Completed* & *Failed* | Always |
+| mintingStatus | string | Song minting status. Valid values are: *Undistributed*, *StreamTokenAgreementApproved*, *MintingPaymentRequested*, *MintingPaymentReceived*, *AwaitingAudioEncoding*, *AwaitingCollaboratorApproval*, *ReadyToDistribute*, *SubmittedForDistribution*, *Distributed*, *Declined*, *Pending* & *Minted* | Always |
 | marketplaceStatus | string | Song marketplace status. Valid valid values are: *NotSelling* & *Selling*. | Always |
 
 **Content example**:
@@ -93,6 +94,7 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
         "streamUrl": "https://www.example.com/bindinglights/blinding_lights.m4a",
         "nftPolicyId": "11123344555",
         "nftPolicyName": "Blinding Lights NFT",
+        "audioEncodingStatus": "Completed",
         "mintingStatus": "Minted",
         "marketplaceStatus": "Selling"
     },
@@ -112,6 +114,7 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
         "streamUrl": "https://www.example.com/saveyourtears/save_your_tears.m4a",
         "nftPolicyId": "4444555666",
         "nftPolicyName": "Save Your Tears NFT",
+        "audioEncodingStatus": "Completed",
         "mintingStatus": "Minted",
         "marketplaceStatus": "NotSelling"
     }
