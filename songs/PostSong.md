@@ -24,6 +24,7 @@ Allows to add a new Song.
 | Field |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
 | title | string | Song title. | Required |
+| archived | boolean | Song archive indicator. Defaults to `false. | Optional |
 | genres | string array | Song genres. | Required |
 | moods | string array | Song moods. | Optional |
 | coverArtUrl | string | Valid URL of cover art picture file. | Optional |

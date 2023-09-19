@@ -17,6 +17,7 @@ Allows to get Song Genres. This endpoint supports pagination and filtering.
 | --- | --- | --- | --- |
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
+| archived | boolean | Indicates if only archived songs should be included. Default is `false`. | Optional |
 | sortOrder | string | Sort order of the results based on the song count. Valid values are **desc** (most songs first) and **asc** (fewest songs first). Default is **desc**.  | Optional |
 | phrase | string | Case-insensitive phrase to filter out songs by searching on the `title`, `description`, `credits` and `nftName` fields. If missing, defaults to no filtering out.| Optional |
 | ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |

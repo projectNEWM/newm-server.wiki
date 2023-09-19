@@ -27,6 +27,7 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 | Field |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
 | title | string | Song title. | Optional |
+| archived | boolean | Song archive indicator. | Optional |
 | genres | string array | Song genres. | Optional |
 | moods | string array | Song moods. | Optional |
 | coverArtUrl | string | Valid URL of cover art picture file. | Optional |

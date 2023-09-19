@@ -15,6 +15,7 @@ Allows to get the song genre count based on filters.
 
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
+| archived | boolean | Indicates if only archived songs should be included. Default is `false`. | Optional |
 | phrase | string | Case-insensitive phrase to filter out songs by searching on the `title`, `description`, `credits` and `nftName` fields. If missing, defaults to no filtering out.| Optional |
 | ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
 | ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |

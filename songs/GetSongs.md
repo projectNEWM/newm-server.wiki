@@ -17,6 +17,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 | --- | --- | --- | --- |
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
+| archived | boolean | Indicates if only archived songs should be included. Default is `false`. | Optional |
 | sortOrder | string | Sort order of the results based on `createdAt` field. Valid values are **desc** (newest first) and **asc** (oldest first). Default is **asc**.  | Optional |
 | phrase | string | Case-insensitive phrase to filter out songs by searching on the `title`, `description`, `credits` and `nftName` fields. If missing, defaults to no filtering out.| Optional |
 | ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
@@ -46,6 +47,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
 | id | string | UUID of the Song. | Always |
+| archived | boolean | Song archive indicator. | Always |
 | ownerId | string | UUID of the Song owner (creator). | Always |
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
 | title | string | Song title. | Always |
@@ -83,6 +85,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 [
     {
         "id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
+        "archived": false,
         "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "createdAt": "2022-04-22T20:47:55.738918",
         "title": "Blinding Lights",
@@ -103,6 +106,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
     },
     {
         "id": "5cd11788-4cc1-4768-b4fa-4c0f519a94c5",
+        "archived": false,
         "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "createdAt": "2022-05-22T20:46:46.738741",
         "title": "Save Your Tears",

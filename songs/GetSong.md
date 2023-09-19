@@ -36,6 +36,7 @@ Allows to get a Song.
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
 | id | string | UUID of the Song. | Always |
+| archived | boolean | Song archive indicator. | Always |
 | ownerId | string | UUID of the Song owner (creator). | Always |
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
 | title | string | Song title. | Always |
@@ -72,6 +73,7 @@ Allows to get a Song.
 ```json
 {
     "id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
+    "archived": false,
     "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
     "createdAt": "2022-04-22T20:47:55.738918",
     "title": "Blinding Lights",
