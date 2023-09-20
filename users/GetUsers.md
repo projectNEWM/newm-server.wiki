@@ -55,6 +55,9 @@ Allows to get Users. This endpoint supports pagination and filtering.
 | websiteUrl | string | Valid URL of User personal website. | Only if available |
 | twitterUrl | string | Valid URL of User Twitter account. | Only if available |
 | instagramUrl | string | Valid URL of User Instagram account. | Only if available |
+| spotifyProfile | string | Spotify artist profile URI. E.g. `spotify:artist:xyz` for artist link `https://open.spotify.com/artist/xyz` include. | Only if available |
+| soundCloudProfile | string | SoundCloud artist profile permalink. E,g. `xyz` for artist link `https://soundcloud.com/xyz`. | Only if available |
+| appleMusicProfile | string | Apple Music artist profile ID. E,g. `xyz` for artist link `https://music.apple.com/abcd/efg/xyz`. | Only if available |
 | location | string | User location. | Only if available |
 | role | string | User role. | Only if available |
 | genre | string | User genre. | Only if available |

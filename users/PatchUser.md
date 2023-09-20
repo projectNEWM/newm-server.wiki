@@ -39,6 +39,9 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 | websiteUrl | string | Valid URL of User personal website. | Optional |
 | twitterUrl | string | Valid URL of User Twitter account. | Optional |
 | instagramUrl | string | Valid URL of User Instagram account. | Optional |
+| spotifyProfile | string | Spotify artist profile URI. E.g. `spotify:artist:xyz` for artist link `https://open.spotify.com/artist/xyz` include. | Optional |
+| soundCloudProfile | string | SoundCloud artist profile permalink. E,g. `xyz` for artist link `https://soundcloud.com/xyz`. | Optional |
+| appleMusicProfile | string | Apple Music artist profile ID. E,g. `xyz` for artist link `https://music.apple.com/abcd/efg/xyz`. | Optional |
 | location | string | User location. | Optional |
 | role | string | User role. | Optional |
 | genre | string | User genre. | Optional |
