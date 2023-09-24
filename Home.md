@@ -98,6 +98,8 @@ The NEWM Server REST API consists of the following:
 
 [Post Submit Transaction](SubmitTransaction)
 
+[Get Wallet Songs](GetUserWalletSongs)
+
 ## Cloudinary
 
 [Request Cloudinary Signature](RequestCloudinarySignature)
