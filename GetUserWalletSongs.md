@@ -67,6 +67,9 @@ From the CIP-30 connected wallet, retrieve the UTxOs using `walletApi.getUtxos()
 
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
+| total | integer | Number of songs that exist for this user's wallet | Always |
+| offset | integer | Pagination offset | Always |
+| limit | integer | Max songs in a page | Always |
 | tokenAmount | integer | Number of stream tokens in the wallet | Always |
 | id | string | UUID of the Song. | Always |
 | archived | boolean | Song archive indicator. | Always |
@@ -104,56 +107,61 @@ From the CIP-30 connected wallet, retrieve the UTxOs using `walletApi.getUtxos()
 **Content example**:
 
 ```json
-[
-    {
-        "tokenAmount": 100000000,
-        "song": {
-            "id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
-            "archived": false,
-            "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
-            "createdAt": "2022-04-22T20:47:55.738918",
-            "title": "Blinding Lights",
-            "genres": ["Synthwave", "Synthpop"],
-            "moods": ["Cool", "Upbeat"],
-            "coverArtUrl": "https://www.example.com/bindinglights/cover.png",
-            "lyricsUrl": "https://www.example.com/bindinglights/lyrics.txt",
-            "description": "Song by The Weeknd",
-            "compositionCopyrightOwner": "© The Weeknd",
-            "compositionCopyrightYear": 2022
-            "duration": 132202,
-            "streamUrl": "https://www.example.com/bindinglights/blinding_lights.m4a",
-            "nftPolicyId": "11123344555",
-            "nftPolicyName": "Blinding Lights NFT",
-            "audioEncodingStatus": "Completed",
-            "mintingStatus": "Minted",
-            "marketplaceStatus": "Selling"
+{
+    "total": 2,
+    "offset": 0,
+    "limit": 25,
+    "songs": [
+        {
+            "tokenAmount": 100000000,
+            "song": {
+                "id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
+                "archived": false,
+                "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
+                "createdAt": "2022-04-22T20:47:55.738918",
+                "title": "Blinding Lights",
+                "genres": ["Synthwave", "Synthpop"],
+                "moods": ["Cool", "Upbeat"],
+                "coverArtUrl": "https://www.example.com/bindinglights/cover.png",
+                "lyricsUrl": "https://www.example.com/bindinglights/lyrics.txt",
+                "description": "Song by The Weeknd",
+                "compositionCopyrightOwner": "© The Weeknd",
+                "compositionCopyrightYear": 2022
+                "duration": 132202,
+                "streamUrl": "https://www.example.com/bindinglights/blinding_lights.m4a",
+                "nftPolicyId": "11123344555",
+                "nftPolicyName": "Blinding Lights NFT",
+                "audioEncodingStatus": "Completed",
+                "mintingStatus": "Minted",
+                "marketplaceStatus": "Selling"
+            },
         },
-    },
-    {
-        "tokenAmount": 50000000,
-        "song": {
-            "id": "5cd11788-4cc1-4768-b4fa-4c0f519a94c5",
-            "archived": false,
-            "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
-            "createdAt": "2022-05-22T20:46:46.738741",
-            "title": "Save Your Tears",
-            "genres": ["Synthwave", "Synthpop"],
-            "moods": ["Sentimental", "Sophisticated"],
-            "coverArtUrl": "https://www.example.com/saveyourtears/cover.png",
-            "lyricsUrl": "https://www.example.com/saveyourtears/lyrics.txt",
-            "description": "Song by The Weeknd",
-            "compositionCopyrightOwner": "© The Weeknd",
-            "compositionCopyrightYear": 2023
-            "duration": 143200,
-            "streamUrl": "https://www.example.com/saveyourtears/save_your_tears.m4a",
-            "nftPolicyId": "4444555666",
-            "nftPolicyName": "Save Your Tears NFT",
-            "audioEncodingStatus": "Completed",
-            "mintingStatus": "Minted",
-            "marketplaceStatus": "NotSelling"
+        {
+            "tokenAmount": 50000000,
+            "song": {
+                "id": "5cd11788-4cc1-4768-b4fa-4c0f519a94c5",
+                "archived": false,
+                "ownerId": "842f5460-76f8-41d8-add9-d043a7a381de",
+                "createdAt": "2022-05-22T20:46:46.738741",
+                "title": "Save Your Tears",
+                "genres": ["Synthwave", "Synthpop"],
+                "moods": ["Sentimental", "Sophisticated"],
+                "coverArtUrl": "https://www.example.com/saveyourtears/cover.png",
+                "lyricsUrl": "https://www.example.com/saveyourtears/lyrics.txt",
+                "description": "Song by The Weeknd",
+                "compositionCopyrightOwner": "© The Weeknd",
+                "compositionCopyrightYear": 2023
+                "duration": 143200,
+                "streamUrl": "https://www.example.com/saveyourtears/save_your_tears.m4a",
+                "nftPolicyId": "4444555666",
+                "nftPolicyName": "Save Your Tears NFT",
+                "audioEncodingStatus": "Completed",
+                "mintingStatus": "Minted",
+                "marketplaceStatus": "NotSelling"
+            }
         }
-    }
-]
+    ]
+}
 ```
 ## ❌ Error Responses
 
