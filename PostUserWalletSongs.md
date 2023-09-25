@@ -13,7 +13,7 @@ Allows to get Songs that exist in the user's Cardano Wallet. This endpoint suppo
 
 **Request Body**:
 
-From the CIP-30 connected wallet, retrieve the UTxOs using `walletApi.getUtxos()`. Pass no parameters to this function to return the entire UTxO set from the wallet. This returns an array of hex strings and is used as the request body. Normally, a `GET` request does not have a request body, but in this case, the UTxO set may be too large to send as parameters.
+From the CIP-30 connected wallet, retrieve the UTxOs using `walletApi.getUtxos()`. Pass no parameters to this function to return the entire UTxO set from the wallet. This returns an array of hex strings and is used as the request body.
 
 ```json
 [
