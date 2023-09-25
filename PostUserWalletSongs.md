@@ -1,4 +1,4 @@
-# Get Wallet Songs
+# Post Wallet Songs
 
 Allows to get Songs that exist in the user's Cardano Wallet. This endpoint supports pagination and filtering.
 
@@ -7,7 +7,7 @@ Allows to get Songs that exist in the user's Cardano Wallet. This endpoint suppo
 
 **URLs**: `/v1/cardano/songs`
 
-**Method**: `GET`
+**Method**: `POST`
 
 **Path Parameters**: None
 
