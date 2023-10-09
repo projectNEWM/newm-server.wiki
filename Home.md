@@ -98,7 +98,7 @@ The NEWM Server REST API consists of the following:
 
 [Post Submit Transaction](SubmitTransaction)
 
-[Get Wallet Songs](GetUserWalletSongs)
+[Post Wallet Songs](PostUserWalletSongs)
 
 [Get Cardano Wallet NFTs](GetCardanoWalletNFTs)
 
