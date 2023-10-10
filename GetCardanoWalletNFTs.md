@@ -41,9 +41,9 @@ Allows the mobile app to retrieve all music NFTs from the user's wallet.
 
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
-| keyType | string | [array|map|string|bytestring|integer] | Always |
+| keyType | string | one of (array,map,string,bytestring,integer) | Always |
 | key | string | metadata key name | Only if not array or map |
-| valueType | string | [array|map|string|bytestring|integer] | Always |
+| valueType | string | one of (array,map,string,bytestring,integer) | Always |
 | value | string | metadata value | Only if available |
 | nestLevel | integer | number of levels deep in the metadata | Always |
 | children | LedgerAssetMetadataItem array | child records of this metadata | Only if available |
