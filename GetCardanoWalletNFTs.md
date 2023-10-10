@@ -32,13 +32,6 @@ Allows the mobile app to retrieve all music NFTs from the user's wallet.
 
 **Content**:
 
- string key_type = 1;
-  string key = 2;
-  string value_type = 3;
-  string value = 4;
-  int32 nest_level = 5;
-  repeated LedgerAssetMetadataItem children = 6;
-
 | Field |   Type  | Description | Condition |
 | --- | --- | --- | --- |
 | keyType | string | one of (array,map,string,bytestring,integer) | Always |
