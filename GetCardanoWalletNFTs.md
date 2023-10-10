@@ -9,17 +9,11 @@ Allows the mobile app to retrieve all music NFTs from the user's wallet.
 
 **Method**: `GET`
 
-**Path Parameters**:
-
-| Parameter |   Type  | Description |
-| --- | --- | --- |
-| xpub | string | bech32-encoded xpub key from the user's wallet. |
-
-
 **Query Parameters**:
 
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
+| xpub | string | bech32-encoded xpub key from the user's wallet. | Always |
 
 **Headers**:
 
