@@ -39,6 +39,7 @@ Allows to add new User.
 | companyName | string | Company name. | Oprional |
 | companyLogoUrl | string | Valid URL of company logo image. | Optional |
 | companyIpRights | boolean | Indicates if the IP rights belong to the company. | Optional |
+| dspPlanSubscribed | boolean | Indicates if subscribed to the DSP pricing plan. | Optional |
 | walletAddress | string | User wallet address. | Optional |
 | email | string | Valid email address. | Required |
 | newPassword | string | Plaintext password. | Required |

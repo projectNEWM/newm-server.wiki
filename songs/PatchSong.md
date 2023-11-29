@@ -36,6 +36,7 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 | album | string | Song album. | Optional |
 | track | integer | Song track. | Optional |
 | language | string | Song language. | Optional |
+| coverRemixSample | boolean | Indicates if the Song is a Cover, Remix or Sample. | Optional |
 | compositionCopyrightOwner | string | Song composition copyright owner. | Optional |
 | compositionCopyrightYear | integer | Song composition copyright year. | Optional |
 | phonographicCopyrightOwner | string | Song phonographic copyright owner. | Optional |

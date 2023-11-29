@@ -65,6 +65,7 @@ Allows to get Users. This endpoint supports pagination and filtering.
 | companyName | string | Company name. | Only if available  |
 | companyLogoUrl | string | Valid URL of company logo image. | Only if available  |
 | companyIpRights | boolean | Indicates if the IP rights belong to the company. | Only if available |
+| dspPlanSubscribed | boolean | Indicates if subscribed to the DSP pricing plan. | Always |
 
 **Content example**:
 
@@ -78,7 +79,8 @@ Allows to get Users. This endpoint supports pagination and filtering.
        "pictureUrl": "https://somewebsite/john-doe.png",
        "role": "Producer",
        "genre": "Pop",
-       "biography": "John is a leading Pop Music Producer"
+       "biography": "John is a leading Pop Music Producer",
+       "dspPlanSubscribed": false
    },
    {
        "id": "46550a07-31f3-48b1-8e12-b7c2a9fcde93",
@@ -88,7 +90,8 @@ Allows to get Users. This endpoint supports pagination and filtering.
        "pictureUrl": "https://somewebsite/jane-doe.png",
        "role": "Singer",
        "genre": "R&B",
-       "biography": "Jane is a leading R&B Singer"
+       "biography": "Jane is a leading R&B Singer",
+       "dspPlanSubscribed": false
    }	
 ]
 ```

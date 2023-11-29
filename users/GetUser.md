@@ -62,8 +62,9 @@ Allows to get an User.
 | walletAddress | string | User wallet address. | Only if requester is the same as target User |
 | email | string | Valid email address. | Only if requester is the same as target User |
 | companyName | string | Company name. | Only if available  |
-| companyLogoUrl | string | Valid URL of company logo image. | Only if available  |
+| companyLogoUrl | string | Valid URL of company logo image. | Only if available |
 | companyIpRights | boolean | Indicates if the IP rights belong to the company. | Only if available |
+| dspPlanSubscribed | boolean | Indicates if subscribed to the DSP pricing plan. | Always |
 
 **Content example**:
 
@@ -81,7 +82,8 @@ Allows to get an User.
     "genre": "Pop",
     "biography": "John is a leading Pop Music Producer",
     "walletAddress": "addr123456789123456789",
-    "email": "john.doe@gmail.com"
+    "email": "john.doe@gmail.com",
+    "dspPlanSubscribed": false
 }
 ```
 ## ❌ Error Responses

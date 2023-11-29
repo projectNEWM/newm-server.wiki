@@ -46,9 +46,10 @@ Allows to update an existing User. Only allowed if the requestor is the same as 
 | role | string | User role. | Optional |
 | genre | string | User genre. | Optional |
 | biography | string | User biography. | Optional |
-| companyName | string | Company name. | Oprional |
+| companyName | string | Company name. | Optional |
 | companyLogoUrl | string | Valid URL of company logo image. | Optional |
 | companyIpRights | boolean | Indicates if the IP rights belong to the company. | Optional |
+| dspPlanSubscribed | boolean | Indicates if subscribed to the DSP pricing plan. | Optional |
 | walletAddress | string | User wallet address. | Optional |
 | email | string | Valid email address. | Optional |
 | newPassword | string | Plaintext password. | Optional |

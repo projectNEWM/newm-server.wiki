@@ -54,6 +54,7 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
 | album | string | Song album. | Only if available |
 | track | integer | Song track. | Only if available |
 | language | string | Song language. | Only if available |
+| coverRemixSample | boolean | Indicates if the Song is a Cover, Remix or Sample | Always |
 | compositionCopyrightOwner | string | Song composition copyright owner. | Only if available |
 | compositionCopyrightYear | integer | Song composition copyright year. | Only if available |
 | phonographicCopyrightOwner | string | Song phonographic copyright owner. | Only if available |
@@ -88,6 +89,7 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
         "coverArtUrl": "https://www.example.com/bindinglights/cover.png",
         "lyricsUrl": "https://www.example.com/bindinglights/lyrics.txt",
         "description": "Song by The Weeknd",
+        "coverRemixSample": false,
         "compositionCopyrightOwner": "© The Weeknd",
         "compositionCopyrightYear": 2022
         "duration": 132202,
@@ -108,6 +110,7 @@ Allows to retrieve all Songs in a Playlist. This endoint supports pagination.
         "coverArtUrl": "https://www.example.com/saveyourtears/cover.png",
         "lyricsUrl": "https://www.example.com/saveyourtears/lyrics.txt",
         "description": "Song by The Weeknd",
+        "coverRemixSample": false,
         "compositionCopyrightOwner": "© The Weeknd",
         "compositionCopyrightYear": 2023
         "duration": 143200,
