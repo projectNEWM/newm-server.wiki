@@ -102,6 +102,8 @@ The NEWM Server REST API consists of the following:
 
 [Get Cardano Wallet NFTs](GetCardanoWalletNFTs)
 
+[Get Cardano Wallet NFT Songs](GetCardanoWalletNFTSongs)
+
 ## Cloudinary
 
 [Request Cloudinary Signature](RequestCloudinarySignature)
