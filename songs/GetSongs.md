@@ -19,7 +19,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
 | archived | boolean | Indicates if only archived songs should be included. Default is `false`. | Optional |
 | sortOrder | string | Sort order of the results based on `createdAt` field. Valid values are **desc** (newest first) and **asc** (oldest first). Default is **asc**.  | Optional |
-| phrase | string | Case-insensitive phrase to filter out songs by searching on the `title`, `description`, `credits` and `nftName` fields. If missing, defaults to no filtering out.| Optional |
+| phrase | string | Case-insensitive phrase to filter out songs by searching the Song `title`, `description`, `album` and `nftName` fields as well as the Song Owner `nickname` if set, otherwise `firstName` and `lastName`. If the parameter is missing, defaults to no filtering out.| Optional |
 | ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
 | ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
 | genres | string list | Comma-separated list of song genres to filter-out results. If missing, defaults to no filtering out.| Optional |
