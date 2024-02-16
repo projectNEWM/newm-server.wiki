@@ -15,9 +15,14 @@ Allows to request a 2FA code (aka verification code) to be send via email.
 
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| email | string | Valid email address to send the 2FA code. | Required |
+| email | string | Valid email address to send the 2FA auth-code. | Required |
+| mustExists | boolean | Indicates if an existing account associated with the `email` must exists to process the request. In other words, it indicates if the request should be ignored when no account is found. If missing, defaults to `false`. | Optional |
 
-**Headers**: None
+**Headers**:
+
+`g-recaptcha-platform: {Web|Android|iOS}`
+
+`g-recaptcha-token: {reCAPTCHA Token for "auth_code" action}`
 
 
 ## ✅ Success Response

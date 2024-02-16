@@ -17,6 +17,10 @@ Allows to add new User.
 
 `Content-Type: application/json`
 
+`g-recaptcha-platform: {Web|Android|iOS}`
+
+`g-recaptcha-token: {reCAPTCHA Token for "signup" action}`
+
 **Content**:
 
 | Field |   Type  | Description | Requirement Type |

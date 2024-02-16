@@ -18,6 +18,10 @@ Allows login using email and password. On success, provides a JWT access token t
 
 `Accept: application/json`
 
+`g-recaptcha-platform: {Web|Android|iOS}`
+
+`g-recaptcha-token: {reCAPTCHA Token for "login" acion}`
+
 **Content**:
 
 | Field |   Type  | Description | Requirement Type |

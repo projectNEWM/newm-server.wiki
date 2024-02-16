@@ -17,6 +17,10 @@ Allows to put (reset) the User password.
 
 `Content-Type: application/json`
 
+`g-recaptcha-platform: {Web|Android|iOS}`
+
+`g-recaptcha-token: {reCAPTCHA Token for "reset_password" action}`
+
 **Content**:
 
 | Field |   Type  | Description | Requirement Type |

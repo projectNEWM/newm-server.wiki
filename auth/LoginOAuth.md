@@ -9,11 +9,11 @@ Allows login using an OAuth2 provider. Currently, supported providers are Google
 
 `/v1/auth/login/google`
 
+`/v1/auth/login/apple`
+
 `/v1/auth/login/facebook`
 
 `/v1/auth/login/linkedit`
-
-`/v1/auth/login/apple`
 
 **Method**: `POST`
 
@@ -26,6 +26,10 @@ Allows login using an OAuth2 provider. Currently, supported providers are Google
 `Content-Type: application/json`
 
 `Accept: application/json`
+
+`g-recaptcha-platform: {Web|Android|iOS}`
+
+`g-recaptcha-token: {reCAPTCHA Token for "login_google", "login_apple", "login_facebook" or "login_linkedit" action}`
 
 **Content**:
 
