@@ -17,7 +17,7 @@ Allows to retrieve all connections of the requesting User from a Mobile device.
 
 `Authorization: Bearer {accessToken}`
 
-`Content-Type: application/json`
+`Accept: application/json`
 
 
 **Content**: None

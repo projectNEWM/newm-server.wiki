@@ -1,7 +1,6 @@
 # Get Cardano Wallet Images
 
-Allows to get the image URL's for all assets in a given wallet. 
-
+Allows to get the image URL's for all assets in all connected wallets of the requesting User.
 
 ## Request
 
@@ -11,11 +10,7 @@ Allows to get the image URL's for all assets in a given wallet.
 
 **Path Parameters**: None
 
-**Query Parameters**:
-
-| Parameter |   Type  | Description | Requirement Type |
-| --- | --- | --- | --- |
-| xpub | string | Extended Public Key of the Cardano Wallet.  | Mandatory |
+**Query Parameters**: None
 
 **Headers**:
 
@@ -47,27 +42,7 @@ JSON list of image URL's.
 ```
 ## ❌ Error Responses
 
-### 1. Bad Request
-
-**Code**: `400 Bad Request`
-
-**Condition**: If any of the  mandatory query parameters is missing.
-
-**Headers**:
-
-Content-Type: application/json`
-
-**Content example**:
-
-```json
-{
-    "code": 400,
-    "description": "Bad Request",
-    "cause": "Missing query param: xpub"
-}
-```
-
-### 2. Unauthorized
+### 1. Unauthorized
 
 **Code**: `401 UNAUTHORIZED`
 

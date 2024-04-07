@@ -29,15 +29,17 @@ Allows to request generation of a Wallet Connection Challenge.
 | --- | --- | --- | --- |
 | method | string | Challenge method to use. Valid values are: `SignedData` and `SignedTransaction` | Required |
 | stakeAddress | string | Stake address of the wallet to be connected. | Required |
-| utxos | string list | List of UTxO's list to create signed-transaction challenge. Only needed if `method` is `SignedTransaction`. | Optional |
+| changeAddress | string | Change address of the wallet to be connected. Only needed if `method` is `SignedTransaction`. | Optional |
+| utxoCborHexList | string list | List of UTxO's (CBOR/hex encoded) to create signed-transaction challenge. Only needed if `method` is `SignedTransaction`. | Optional |
 
 **Content example**:
 
 ```json
 {
     "method": "SignedTransaction",
-    "stakeAddress": "stake1uyqnx5kzvrqkm437xsqat8defa4je5coyptl1m3hp94xs6t2ngh6c",
-    "utxos": [
+    "stakeAddress": "stake1uzl65wzu364hh0wxex94qsf5xkeaq2mnmc7xgnsnsjuqr4qruvxwu",
+    "changeAddress": "addr1qrvnxkaylr4upwxfxctpxpcumj0fl6fdujdc72j8sgpraa9l4gu9er4t0w7udjvt2pqngddn6q4h8h3uv38p8p9cq82qav4lmp",
+    "utxoCborHexList": [
         "82825820bc43a0453f0681d841798aafa11be39c49215ed9031d6dc29cb79dfeda05239a0182583",
         "828258204dd9215f2c3900f9760793148e4ca37f22d8447e45947c27321134672fd64b200185667",
         "82825820bc43a04598aafa11be39c49215ed903149a21a2efb428101825839003a5cbc099211950",

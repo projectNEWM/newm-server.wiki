@@ -1,6 +1,6 @@
 # Get Cardano Wallet NFT Songs
 
-Allows to get all NFT Songs for a given wallet. 
+Allows to get all NFT Songs for all connected wallets of the requesting User. 
 
 
 ## Request
@@ -15,7 +15,6 @@ Allows to get all NFT Songs for a given wallet.
 
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| xpub | string | Extended Public Key of the Cardano Wallet.  | Mandatory |
 | legacy | boolean | Indicates if songs from legacy (non CIP-60 compliant) NFTs should be included. Default is `false` | Optional |
 
 **Headers**:
@@ -94,27 +93,7 @@ Allows to get all NFT Songs for a given wallet.
 ```
 ## ❌ Error Responses
 
-### 1. Bad Request
-
-**Code**: `400 Bad Request`
-
-**Condition**: If any of the  mandatory query parameters is missing.
-
-**Headers**:
-
-Content-Type: application/json`
-
-**Content example**:
-
-```json
-{
-    "code": 400,
-    "description": "Bad Request",
-    "cause": "Missing query param: xpub"
-}
-```
-
-### 2. Unauthorized
+### 1. Unauthorized
 
 **Code**: `401 UNAUTHORIZED`
 
