@@ -113,3 +113,17 @@ The NEWM Server REST API consists of the following:
 [Create iDenfy Verification Session](CreateIdenfyVerificationSession)
 
 [Report iDenfy Verification Result (Callback)](ReportIdenfyVerificationResult)
+
+## Wallet Connection
+
+[Generate Wallet Connection Challenge](GenerateChallenge)
+
+[Answer Wallet Connection Challenge](AnswerChallenge)
+
+[Generate Wallet Connection QR Code](GenerateQRCode)
+
+[Connect Wallet](ConnectWallet)
+
+[Disconnect Wallet](DisconnectWallet)
+
+[Get Wallet Connections](GetWalletConnections)
