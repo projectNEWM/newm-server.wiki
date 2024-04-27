@@ -127,3 +127,11 @@ The NEWM Server REST API consists of the following:
 [Disconnect Wallet](DisconnectWallet)
 
 [Get Wallet Connections](GetWalletConnections)
+
+## Marketplace
+
+[Get Marketplace Sale](GetMarketplaceSale)
+
+[Get Marketplace Sales](GetMarketplaceSales)
+
+[Get Marketplace Sale Count](GetMarketplaceSaleCount)
