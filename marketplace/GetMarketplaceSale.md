@@ -47,7 +47,8 @@ Allows to get a single Marketplace Sale.
 | bundleAmount | int64 | Amount of tokens in one unit of sale. | Always |
 | costPolicyId | string | Policy ID of the cost token. | Always |
 | costAssetName | string | Asset Name (hex-encoded) of the cost token. | Always |
-| costAmount | int64 | Amount of tokens in one unit of cost. | Always |
+| costAmount | int64 | Token amount in one unit of cost. | Always |
+| costAmountUsd | string | USD amount in one unit of cost. | Always |
 | maxBundleSize | int64 | Maximum bundle size allowed. | Always |
 | totalBundleQuantity | int64 | Total quantity of bundles originally for sale. | Always |
 | availableBundleQuantity | int64 | Available quantity of bundles for sale. | Always |
@@ -60,12 +61,16 @@ Allows to get a single Marketplace Sale.
 | id | string | UUID of the Song. | Always |
 | artistId | string | UUID of the song artist. | Always |
 | artistName | string | Stage name of the song artist. | Always |
+| artistPictureUrl | string | Valid URL of the song artist picture file. | Only if available |
 | title | string | Song title. | Always |
+| description | string | Song description. | Only if available |
+| parentalAdvisory | string | Song parental advisory. | Only if available |
 | genres | string array | Song genres. | Always |
-| moods | string array | Song moods. | Always |
+| moods | string array | Song moods. | Only if available |
 | coverArtUrl | string | Valid URL of cover art picture file. | Always |
 | clipUrl | string | Valid URL of song audio clip file. | Always |
 | tokenAgreementUrl | string | Valid URL of song token agreetment document. | Always |
+| assetUrl | string | Valid URL of song asset at `pool.pm` or `cardanoscan.io`. | Always |
 | collaborators | object array | Song collaborator objects (see details bellow). | Always |
 
 *SongCollaborator Object:*
@@ -74,6 +79,7 @@ Allows to get a single Marketplace Sale.
 | --- | --- | --- | --- |
 | id | string | UUID of the song collaborator. | Always |
 | name | string | Stage name of the song collaborator. | Always |
+| pictureUrl | string | Valid URL of the song colaborator picture file. | Only if available |
 | role | string | Role of the song collaborator. | Always |
 
 
@@ -96,22 +102,27 @@ Allows to get a single Marketplace Sale.
     "song": {
        "id": "85d286ee-8deb-4813-2943-446d9dab80dd",
        "artistId": "55286ee-77eb-6813-2943-546d966b8067",
-       "artisName": "The Weeknd",
+       "artistName": "The Weeknd",
+       "artistPictureUrl": "https://www.example.com/theweeknd.png",
        "title": "Blinding Lights",
+       "description": "Song by The Weeknd",
        "genres": ["Synthwave", "Synthpop"],
        "moods": ["Cool", "Upbeat"],
        "coverArtUrl": "https://www.example.com/bindinglights/cover.png",
        "clipUrl": "https://www.example.com/bindinglights/clip.mp3",
        "tokenAgreementUrl": "https://www.example.com/bindinglights/agreement.pdf",
+       "assetUrl": "https://www.example.com/asset85d286eede48132943446d9dab80dd",
        "collaborators": [
           {
              "id": "78d286ee-87eb-4613-2943-78889dab80dd",
              "name": "John Doe",
+             "pictureUrl": "https://www.example.com/johndoe.png",
              "role": "Producer"
           },
           {
              "id": "57d286ee-97eb-3613-5943-44449dab80dd",
              "name": "Jane Doe",
+             "pictureUrl": "https://www.example.com/janedoe.png",
              "role": "Lyrics"
           }
        ]
