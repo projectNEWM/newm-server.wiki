@@ -17,8 +17,8 @@ Allows to retrieve Playlists. This endpoint supports pagination and filtering.
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
 | sortOrder | string | Sort order of the results based on `createdAt` field. Valid values are **desc** (newest first) and **asc** (oldest first). Default is **asc**.  | Optional |
-| ids | string list | Comma-separated list of playlist UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
-| ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
+| ids | string list | Comma-separated list of playlist UUID's for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| ownerIds | string list | Comma-separated list of owner UUID's for filtering results.  A value of "me" can be used instead of the caller's UUID. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.  | Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 

@@ -18,10 +18,10 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
 | sortOrder | string | Sort order of the results based on `createdAt` field. Valid values are **desc** (newest first) and **asc** (oldest first). Default is **asc**.  | Optional |
 | inbound | boolean | Selects inbound collaborations (requestor is collaborator) or outbound (requestor is owner). Default is `false`.| Optional |
-| ids | string list | Comma-separated list of Collaboration UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
-| songIds | string list | Comma-separated list of Song UUID's to filter-out results. | Optional |
-| emails | string list | Comma-separated list of Collaboration emails to filter-out results. | Optional |
-| statuses | string list | Comma-separated list of Collaboration statuses to filter-out results. | Optional |
+| ids | string list | Comma-separated list of Collaboration UUID's for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
+| songIds | string list | Comma-separated list of Song UUID's for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
+| emails | string list | Comma-separated list of Collaboration emails for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
+| statuses | string list | Comma-separated list of Collaboration statuses for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 

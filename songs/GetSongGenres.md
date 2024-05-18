@@ -20,11 +20,11 @@ Allows to get Song Genres. This endpoint supports pagination and filtering.
 | archived | boolean | Indicates if only archived songs should be included. Default is `false`. | Optional |
 | sortOrder | string | Sort order of the results based on the song count. Valid values are **desc** (most songs first) and **asc** (fewest songs first). Default is **desc**.  | Optional |
 | phrase | string | Case-insensitive phrase to filter out songs by searching the Song `title`, `description`, `album` and `nftName` fields as well as the Song Owner `nickname` if set, otherwise `firstName` and `lastName`. If the parameter is missing, defaults to no filtering out.| Optional |
-| ids | string list | Comma-separated list of song UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
-| ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
-| genres | string list | Comma-separated list of song genres to filter-out results. If missing, defaults to no filtering out.| Optional |
-| moods | string list | Comma-separated list of song moods to filter-out results. If missing, defaults to no filtering out.| Optional |
-| mintingStatuses | string list | Comma-separated list of song Song minting statuses to filter-out results. If missing, defaults to no filtering out.| Optional |
+| ids | string list | Comma-separated list of song UUID's for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
+| ownerIds | string list | Comma-separated list of owner UUID's for filtering results.  A value of "me" can be used instead of the caller's UUID.  Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
+| genres | string list | Comma-separated list of song genres for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
+| moods | string list | Comma-separated list of song moods to for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| mintingStatuses | string list | Comma-separated list of song Song minting statuses for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 

@@ -14,8 +14,8 @@ Allows to get a playlist count based on filters.
 
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
-| ids | string list | Comma-separated list of playlist UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
-| ownerIds | string list | Comma-separated list of owner UUID's to filter-out results.  A value of "me" can be used instead of the caller's UUID.  If missing, defaults to no filtering out.  | Optional |
+| ids | string list | Comma-separated list of playlist UUID's for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| ownerIds | string list | Comma-separated list of owner UUID's for filtering results.  A value of "me" can be used instead of the caller's UUID. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.  | Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 

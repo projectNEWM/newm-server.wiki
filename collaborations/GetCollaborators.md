@@ -18,8 +18,8 @@ Allows to retrieve Collaborators to the requester songs. This endpoint supports 
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
 | sortOrder | string | Sort order of the results based on `email` field. Valid values are **desc** and **asc**. Default is **asc**.  | Optional |
 | excludeMe | boolean | Indicates whether or not to exclude the Song owner. Default is `false`. | Optional |
-| songIds | string list | Comma-separated list of Song UUID's to filter-out collaborators. | Optional |
-| emails | string list | Comma-separated list of emails to filter-out collaborators. | Optional |
+| songIds | string list | Comma-separated list of Song UUID's for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
+| emails | string list | Comma-separated list of emails for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
 | phrase | string | Case-insensitive phrase to filter out collaborators by searching on the `email`, `user.firstName` and `user.lastName` fields. If missing, defaults to no filtering out.| Optional |
 
 

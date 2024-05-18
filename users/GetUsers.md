@@ -20,9 +20,9 @@ Allows to get Users. This endpoint supports pagination and filtering.
 | offset | integer | Start offset of paginated results to retrieve. Default is 0.  | Optional |
 | limit | integer | Maximum number of paginated results to retrieve. Default is 25.  | Optional |
 | sortOrder | string | Sort order of the results based on `createdAt` field. Valid values are **desc** (newest first) and **asc** (oldest first). Default is **asc**.  | Optional |
-| ids | string list | Comma-separated list of user UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
-| roles | string list | Comma-separated list of user roles to filter-out results. If missing, defaults to no filtering out.| Optional |
-| genres | string list | Comma-separated list of user genres to filter-out results. If missing, defaults to no filtering out.| Optional |
+| ids | string list | Comma-separated list of user UUID's for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified. | Optional |
+| roles | string list | Comma-separated list of user roles for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| genres | string list | Comma-separated list of user genres for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 

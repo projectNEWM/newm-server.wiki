@@ -16,12 +16,12 @@ Allows to get Marketplace Sale count based on filters.
 | Parameter |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
 | phrase | string | Case-insensitive phrase to filter out sales by searching the associated song's title and artist's stage name. If the parameter is missing, defaults to no filtering out.| Optional |
-| ids | string list | Comma-separated list of sale UUID's to filter-out results. If missing, defaults to no filtering out.| Optional |
-| songIds | string list | Comma-separated list of song UUID's to filter-out results. | Optional |
-| artistIds | string list | Comma-separated list of song artist UUID's to filter-out results. | Optional |
-| genres | string list | Comma-separated list of song genres to filter-out results. If missing, defaults to no filtering out.| Optional |
-| moods | string list | Comma-separated list of song moods to filter-out results. If missing, defaults to no filtering out.| Optional |
-| statuses | string list | Comma-separated list of sale statuses to filter-out results. If missing, defaults to no filtering out.| Optional |
+| ids | string list | Comma-separated list of sale UUIDs for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| songIds | string list | Comma-separated list of song UUIDs for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| artistIds | string list | Comma-separated list of song artist UUIDs for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| genres | string list | Comma-separated list of song genres for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| moods | string list | Comma-separated list of song moods for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| statuses | string list | Comma-separated list of sale statuses for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 
