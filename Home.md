@@ -135,3 +135,9 @@ The NEWM Server REST API consists of the following:
 [Get Marketplace Sales](GetMarketplaceSales)
 
 [Get Marketplace Sale Count](GetMarketplaceSaleCount)
+
+[Get Marketplace Artist](GetMarketplaceArtist)
+
+[Get Marketplace Artists](GetMarketplaceArtists)
+
+[Get Marketplace Artist Count](GetMarketplaceArtistCount)

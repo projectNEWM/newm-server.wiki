@@ -19,7 +19,6 @@ Allows to get a single Marketplace Sale.
 
 **Headers**:
 
-
 `Accept: application/json`
 
 `g-recaptcha-platform: {Web|Android|iOS}`

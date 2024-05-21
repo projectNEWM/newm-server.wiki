@@ -31,13 +31,13 @@ Allows to get Users. This endpoint supports pagination and filtering.
 
 `Accept: application/json`
 
+`Authorization: Bearer {accessToken}`
+
 ## ✅ Success Response
 
 **Code**: `200 OK`
 
 **Headers**:
-
-`Authorization: Bearer {accessToken}`
 
 `Content-Type: application/json`
 
