@@ -19,7 +19,7 @@ Allows to put (reset) the User password.
 
 `g-recaptcha-platform: {Web|Android|iOS}`
 
-`g-recaptcha-token: {reCAPTCHA Token for "reset_password" action}`
+`g-recaptcha-token: {reCAPTCHA Token for "password_reset" action}`
 
 **Content**:
 

@@ -24,7 +24,7 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
 | artistIds | string list | Comma-separated list of song artist UUIDs for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
 | genres | string list | Comma-separated list of song genres for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
 | moods | string list | Comma-separated list of song moods for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
-| statuses | string list | Comma-separated list of sale statuses for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
+| saleStatuses | string list | Comma-separated list of sale statuses for filtering results. Prefix each value with `-` to exclude and `+` (optional) to include. Defaults to inclusion if no prefix is specified.| Optional |
 | olderThan | string | ISO-8601 formated oldest (maximum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 | newerThan | string | ISO-8601 formated newest (minimum) timestamp to filter-out results. If missing, defaults to no filtering out.| Optional |
 
@@ -58,7 +58,7 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
 | bundleAmount | int64 | Amount of tokens in one unit of sale. | Always |
 | costPolicyId | string | Policy ID of the cost token. | Always |
 | costAssetName | string | Asset Name (hex-encoded) of the cost token. | Always |
-| costAmount | int64 | Token amount in one unit of cost. | Always |
+| costAmount | int64 | Token amount (6 decimal places) in one unit of cost. | Always |
 | costAmountUsd | string | USD amount in one unit of cost. | Always |
 | maxBundleSize | int64 | Maximum bundle size allowed. | Always |
 | totalBundleQuantity | int64 | Total quantity of bundles originally for sale. | Always |
@@ -107,7 +107,7 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
         "bundleAmount": 1,
         "costPolicyId": "682fe60c9918842b3323c43b5144bc3d52a23bd2fb81345560d73f63",
         "costAssetName": "4e45574d",
-        "costAmount": 1,
+        "costAmount": 10000000,
         "maxBundleSize": 1000000,
         "totalBundleQuantity": 100000000,
         "availableBundleQuantity": 400000,
@@ -149,7 +149,7 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
         "bundleAmount": 1,
         "costPolicyId": "682fe60c9918842b3323c43b5144bc3d52a23bd2fb81345560d73f63",
         "costAssetName": "4e45574d",
-        "costAmount": 5,
+        "costAmount": 5000000,
         "maxBundleSize": 1000000,
         "totalBundleQuantity": 50000000,
         "availableBundleQuantity": 80000,

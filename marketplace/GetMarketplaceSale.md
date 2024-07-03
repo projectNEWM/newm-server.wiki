@@ -46,7 +46,7 @@ Allows to get a single Marketplace Sale.
 | bundleAmount | int64 | Amount of tokens in one unit of sale. | Always |
 | costPolicyId | string | Policy ID of the cost token. | Always |
 | costAssetName | string | Asset Name (hex-encoded) of the cost token. | Always |
-| costAmount | int64 | Token amount in one unit of cost. | Always |
+| costAmount | int64 | Token amount (6 decimal places) in one unit of cost. | Always |
 | costAmountUsd | string | USD amount in one unit of cost. | Always |
 | maxBundleSize | int64 | Maximum bundle size allowed. | Always |
 | totalBundleQuantity | int64 | Total quantity of bundles originally for sale. | Always |
@@ -94,7 +94,7 @@ Allows to get a single Marketplace Sale.
     "bundleAmount": 1,
     "costPolicyId": "682fe60c9918842b3323c43b5144bc3d52a23bd2fb81345560d73f63",
     "costAssetName": "4e45574d",
-    "costAmount": 1,
+    "costAmount": 10000000,
     "maxBundleSize": 1000000,
     "totalBundleQuantity": 100000000,
     "availableBundleQuantity": 400000,
