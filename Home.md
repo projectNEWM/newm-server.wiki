@@ -104,6 +104,10 @@ The NEWM Server REST API consists of the following:
 
 [Get Cardano Wallet Images](GetCardanoWalletImages)
 
+[Get ADA Price](GetAdaPrice)
+
+[Get NEWM Price](GetNewmPrice)
+
 ## Cloudinary
 
 [Request Cloudinary Signature](RequestCloudinarySignature)
