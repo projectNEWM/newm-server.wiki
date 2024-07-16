@@ -5,7 +5,7 @@ Allows to generate a Marketplace Sale-End Amount.
 
 ## Request
 
-**URLs**: `/v1/marketplace/sales/end/amount`
+**URL**: `/v1/marketplace/sales/end/amount`
 
 **Method**: `POST`
 

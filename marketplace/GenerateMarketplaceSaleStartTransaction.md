@@ -5,7 +5,7 @@ Allows to generate a Marketplace Sale-Start Transaction.
 
 ## Request
 
-**URLs**: `/v1/marketplace/sales/start/transaction`
+**URL**: `/v1/marketplace/sales/start/transaction`
 
 **Method**: `POST`
 

@@ -4,9 +4,7 @@ Allows to a Marketplace Artist count based on filters.
 
 ## Request
 
-**URLs**:
-
-`/v1/marketplace/artists/count`
+**URL**: `/v1/marketplace/artists/count`
 
 **Method**: `GET`
 

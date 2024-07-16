@@ -5,7 +5,7 @@ Allows to get Song Genres. This endpoint supports pagination and filtering.
 
 ## Request
 
-**URLs**: `/v1/songs/genres`
+**URL**: `/v1/songs/genres`
 
 **Method**: `GET`
 

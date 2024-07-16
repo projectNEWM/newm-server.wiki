@@ -5,7 +5,7 @@ Allows to get Songs that exist in the user's Cardano Wallet. This endpoint suppo
 
 ## Request
 
-**URLs**: `/v1/cardano/songs`
+**URL**: `/v1/cardano/songs`
 
 **Method**: `POST`
 

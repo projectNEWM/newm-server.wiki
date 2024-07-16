@@ -4,9 +4,7 @@ Allows to an user count based on filters.
 
 ## Request
 
-**URLs**:
-
-`/v1/users/count`
+**URL**: `/v1/users/count`
 
 **Method**: `GET`
 

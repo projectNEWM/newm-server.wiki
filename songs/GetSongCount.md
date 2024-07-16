@@ -4,7 +4,7 @@ Allows to get a song count based on filters.
 
 ## Request
 
-**URLs**: `/v1/songs/count`
+**URL**: `/v1/songs/count`
 
 **Method**: `GET`
 

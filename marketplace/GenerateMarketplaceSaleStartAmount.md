@@ -5,7 +5,7 @@ Allows to generate a Marketplace Sale-Start Amount.
 
 ## Request
 
-**URLs**: `/v1/marketplace/sales/start/amount`
+**URL**: `/v1/marketplace/sales/start/amount`
 
 **Method**: `POST`
 

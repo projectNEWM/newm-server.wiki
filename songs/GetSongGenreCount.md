@@ -5,7 +5,7 @@ Allows to get the song genre count based on filters.
 
 ## Request
 
-**URLs**: `/v1/songs/genres/count`
+**URL**: `/v1/songs/genres/count`
 
 **Method**: `GET`
 

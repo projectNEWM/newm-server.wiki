@@ -5,7 +5,7 @@ Allows to generate a Marketplace Sale-End Transaction.
 
 ## Request
 
-**URLs**: `/v1/marketplace/sales/end/transaction`
+**URL**: `/v1/marketplace/sales/end/transaction`
 
 **Method**: `POST`
 

@@ -5,7 +5,7 @@ Allows to get Marketplace Sale count based on filters.
 
 ## Request
 
-**URLs**: `/v1/marketplace/sales/count`
+**URL**: `/v1/marketplace/sales/count`
 
 **Method**: `GET`
 

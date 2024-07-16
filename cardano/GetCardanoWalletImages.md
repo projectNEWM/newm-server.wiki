@@ -4,7 +4,7 @@ Allows to get the image URL's for all assets in all connected wallets of the req
 
 ## Request
 
-**URLs**: `/v1/cardano/images`
+**URL**: `/v1/cardano/images`
 
 **Method**: `GET`
 

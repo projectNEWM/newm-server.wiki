@@ -5,9 +5,7 @@ Allows to get Marketplace Artists. This endpoint supports pagination and filteri
 
 ## Request
 
-**URLs**:
-
-`/v1/marketplace/artists`
+**URL**: `/v1/marketplace/artists`
 
 **Method**: `GET`
 

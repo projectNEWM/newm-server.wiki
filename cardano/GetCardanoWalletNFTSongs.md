@@ -5,7 +5,7 @@ Allows to get all NFT Songs for all connected wallets of the requesting User.
 
 ## Request
 
-**URLs**: `/v1/cardano/nft/songs`
+**URL**: `/v1/cardano/nft/songs`
 
 **Method**: `GET`
 

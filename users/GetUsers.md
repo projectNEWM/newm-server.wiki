@@ -5,9 +5,7 @@ Allows to get Users. This endpoint supports pagination and filtering.
 
 ## Request
 
-**URLs**:
-
-`/v1/users`
+**URL**: `/v1/users`
 
 **Method**: `GET`
 

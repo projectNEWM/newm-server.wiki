@@ -5,7 +5,7 @@ Allows to get Songs. This endpoint supports pagination and filtering.
 
 ## Request
 
-**URLs**: `/v1/songs`
+**URL**: `/v1/songs`
 
 **Method**: `GET`
 

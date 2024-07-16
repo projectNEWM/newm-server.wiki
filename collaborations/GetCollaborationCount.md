@@ -4,7 +4,7 @@ Allows to get a Collaboration count based on filters.
 
 ## Request
 
-**URLs**: `/v1/collaborations/count`
+**URL**: `/v1/collaborations/count`
 
 **Method**: `GET`
 

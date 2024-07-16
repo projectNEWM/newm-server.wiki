@@ -5,7 +5,7 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
 
 ## Request
 
-**URLs**: `/v1/marketplace/sales`
+**URL**: `/v1/marketplace/sales`
 
 **Method**: `GET`
 

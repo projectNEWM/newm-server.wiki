@@ -5,9 +5,7 @@ Allows to get a single Marketplace Artist.
 
 ## Request
 
-**URLs**:
-
-`/v1/marketplace/artists/{artistId}`
+**URL**: `/v1/marketplace/artists/{artistId}`
 
 **Method**: `GET`
 

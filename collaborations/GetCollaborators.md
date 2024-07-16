@@ -4,7 +4,7 @@ Allows to retrieve Collaborators to the requester songs. This endpoint supports 
 
 ## Request
 
-**URLs**: `/v1/collaborations/collaborators`
+**URL**: `/v1/collaborations/collaborators`
 
 **Method**: `GET`
 

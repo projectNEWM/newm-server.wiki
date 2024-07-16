@@ -5,7 +5,7 @@ Allows to generate a Marketplace Order Transaction.
 
 ## Request
 
-**URLs**: `/v1/marketplace/orders/transaction`
+**URL**: `/v1/marketplace/orders/transaction`
 
 **Method**: `POST`
 

@@ -4,7 +4,7 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
 
 ## Request
 
-**URLs**: `/v1/collaborations`
+**URL**: `/v1/collaborations`
 
 **Method**: `GET`
 

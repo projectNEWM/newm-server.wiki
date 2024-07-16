@@ -5,7 +5,7 @@ Allows to generate a Marketplace Order Amount.
 
 ## Request
 
-**URLs**: `/v1/marketplace/orders/amount`
+**URL**: `/v1/marketplace/orders/amount`
 
 **Method**: `POST`
 

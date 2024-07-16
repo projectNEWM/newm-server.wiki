@@ -5,7 +5,7 @@ Allows to get a single Marketplace Sale.
 
 ## Request
 
-**URLs**: `/v1/marketplace/sales/{saleId}`
+**URL**: `/v1/marketplace/sales/{saleId}`
 
 **Method**: `GET`
 

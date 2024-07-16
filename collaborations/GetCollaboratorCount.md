@@ -4,7 +4,7 @@ Allows to retrieve the Collaborators count of the requester songs.
 
 ## Request
 
-**URLs**: `/v1/collaborations/collaborators/count`
+**URL**: `/v1/collaborations/collaborators/count`
 
 **Method**: `GET`
 
