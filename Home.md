@@ -157,3 +157,12 @@ The NEWM Server REST API consists of the following:
 [Generate Marketplace Order Amount](GenerateMarketplaceOrderAmount)
 
 [Generate Marketplace Order Transaction](GenerateMarketplaceOrderTransaction)
+
+
+## Client Configuration
+
+[Get Studio Client Configuration](GetStudioClientConfig)
+
+[Get Marketplace Client Configuration](GetMarketplaceClientConfig)
+
+[Get Mobile Client Configuration](GetMobileClientConfig)
