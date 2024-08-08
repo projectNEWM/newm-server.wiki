@@ -18,7 +18,9 @@ Allows to query the NEWM token price in USD.
 
 `Accept: application/json`
 
-`Authorization: Bearer {accessToken}`
+`g-recaptcha-platform: {Web|Android|iOS}`
+
+`g-recaptcha-token: {reCAPTCHA Token for "get_newm_price" action}`
 
 ## ✅ Success Response
 
@@ -43,12 +45,25 @@ Allows to query the NEWM token price in USD.
 ```
 ## ❌ Error Responses
 
-### 1. Unauthorized
+### 1. Forbidden
 
-**Code**: `401 UNAUTHORIZED`
+**Code**: `403 FORBIDDEN`
 
-**Condition**: If `{accessToken}` is invalid or expired.
+**Condition**: If reCAPTCHA fails.
 
+**Headers**:
+
+`Content-Type: application/json`
+
+**Content example**:
+
+```json
+{
+    "code": 403,
+    "description": "Forbidden",
+    "cause": "Recaptcha failed"
+}
+```
 
 ## See Also
 
