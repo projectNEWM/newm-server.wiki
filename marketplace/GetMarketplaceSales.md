@@ -56,9 +56,9 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
 | bundlePolicyId | string | Policy ID of the bundle token. | Always |
 | bundleAssetName | string | Asset Name (hex-encoded) of the bundle token. | Always |
 | bundleAmount | int64 | Amount of tokens in one unit of sale. | Always |
-| costPolicyId | string | Policy ID of the cost token. | Always |
-| costAssetName | string | Asset Name (hex-encoded) of the cost token. | Always |
-| costAmount | int64 | Token amount (6 decimal places) in one unit of cost. | Always |
+| costPolicyId | string | Policy ID of the cost token, or *555344* if USD. | Always |
+| costAssetName | string | Asset Name (hex-encoded) of the cost token, or empty if USD. | Always |
+| costAmount | int64 | Token amount (12 decimal-places if USD or 6 otherwise) in one unit of cost. | Always |
 | costAmountUsd | string | USD amount in one unit of cost. | Always |
 | maxBundleSize | int64 | Maximum bundle size allowed. | Always |
 | totalBundleQuantity | int64 | Total quantity of bundles originally for sale. | Always |

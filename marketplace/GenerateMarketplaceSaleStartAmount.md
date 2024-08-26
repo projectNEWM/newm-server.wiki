@@ -31,9 +31,9 @@ Allows to generate a Marketplace Sale-Start Amount.
 | bundlePolicyId | string | Policy ID of the bundle token. | Always |
 | bundleAssetName | string | Asset Name (hex-encoded) of the bundle token. | Always |
 | bundleAmount | int64 | Amount of tokens in one unit of sale. | Always |
-| costPolicyId | string | Policy ID of the cost token. If missing, defaults to NEWM token. | Optional |
-| costAssetName | string | Asset Name (hex-encoded) of the cost token. If missing, defaults to NEWM token. | Optional |
-| costAmount | int64 | Token amount (6 decimal places) in one unit of cost. | Always |
+| costPolicyId | string | Policy ID of the cost token. If missing, defaults to USD. | Optional |
+| costAssetName | string | Asset Name (hex-encoded) of the cost token. If missing, defaults to USD. | Optional |
+| costAmount | int64 | Token amount (12 decimal-places if USD or 6 otherwise) in one unit of cost. | Always |
 | totalBundleQuantity | int64 | Total quantity of bundles for sale. | Always |
 
 **Content example**:
