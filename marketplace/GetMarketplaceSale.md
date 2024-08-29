@@ -48,6 +48,7 @@ Allows to get a single Marketplace Sale.
 | costAssetName | string | Asset Name (hex-encoded) of the cost token, or empty if USD. | Always |
 | costAmount | int64 | Token amount (12 decimal-places if USD or 6 otherwise) in one unit of cost. | Always |
 | costAmountUsd | string | USD amount in one unit of cost. | Always |
+| costAmountNewm | string | NEWM Token amount in one unit of cost. | Always |
 | maxBundleSize | int64 | Maximum bundle size allowed. | Always |
 | totalBundleQuantity | int64 | Total quantity of bundles originally for sale. | Always |
 | availableBundleQuantity | int64 | Available quantity of bundles for sale. | Always |
@@ -95,6 +96,8 @@ Allows to get a single Marketplace Sale.
     "costPolicyId": "682fe60c9918842b3323c43b5144bc3d52a23bd2fb81345560d73f63",
     "costAssetName": "4e45574d",
     "costAmount": 10000000,
+    "costAmountUsd": "0.1234456",
+    "costAmountNewm": "10.123456",
     "maxBundleSize": 1000000,
     "totalBundleQuantity": 100000000,
     "availableBundleQuantity": 400000,
