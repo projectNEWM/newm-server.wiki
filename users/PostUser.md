@@ -49,6 +49,7 @@ Allows to add new User.
 | newPassword | string | Plaintext password. | Required |
 | confirmPassword | string | Plaintext password confirmation. | Required |
 | authCode | string | 2FA Code. | Required |
+| clientPlatform | string | Client platform type. Valid values are: `Web`, `Android` and `IOS`. Defaults to `Web` if missing. | Optional |
 
 **Content example**:
 

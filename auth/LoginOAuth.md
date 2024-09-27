@@ -39,6 +39,7 @@ Allows login using an OAuth2 provider. Currently, supported providers are Google
 | idToken | string | OAuth2 ID token (hex-string encoded). Currently, only suppported for Apple. | Required only if `accessToken ` and `code` not specified. |
 | code | string | OAuth2 authorization code (hex-string encoded). | Required only if `accessToken ` and `idToken ` not specified. |
 | redirectUri | string | OAuth2 redirection URI. | Required only if `accessToken ` and `idToken ` not specified. Some mobile clients don't require it (check Client SDK documentation) |
+| clientPlatform | string | Client platform type. Valid values are: `Web`, `Android` and `IOS`. Defaults to `Web` if missing. | Optional |
 
 **Content example (using OAuth2 access token)**:
 
