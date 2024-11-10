@@ -127,4 +127,6 @@ Allows to generate a Marketplace Order Amount.
 ```
 ## See Also
 
+[Get Marketplace Order Fees](GetMarketplaceOrderFees)
+
 [Generate Marketplace Order Transaction](GenerateMarketplaceOrderTransaction)
