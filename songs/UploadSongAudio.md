@@ -143,4 +143,6 @@ Allows uploading the Song audio file.
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
+[Get Song Smart Links](GetSongSmartLinks)
+
 [Get Song Genre Count](GetSongGenreCount)

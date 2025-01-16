@@ -97,4 +97,6 @@ Allows to get Song Genres. This endpoint supports pagination and filtering.
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
+[Get Song Smart Links](GetSongSmartLinks)
+
 [Get Song Genre Count](GetSongGenreCount)

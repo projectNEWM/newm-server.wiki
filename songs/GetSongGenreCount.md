@@ -99,4 +99,6 @@ Allows to get the song genre count based on filters.
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
+[Get Song Smart Links](GetSongSmartLinks)
+
 [Get Song Genres](GetSongGenres)

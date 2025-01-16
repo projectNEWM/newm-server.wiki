@@ -152,6 +152,8 @@ Allows to update an existing Song. Only allowed if the requestor is the Song own
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
+[Get Song Smart Links](GetSongSmartLinks)
+
 [Get Song Genres](GetSongGenres)
 
 [Get Song Genre Count](GetSongGenreCount)

@@ -111,6 +111,8 @@ Deletes an existing Song. Only allowed if the requestor is the Song owner.
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
+[Get Song Smart Links](GetSongSmartLinks)
+
 [Get Song Genres](GetSongGenres)
 
 [Get Song Genre Count](GetSongGenreCount)

@@ -159,6 +159,8 @@ Allows to get a Song.
 
 [Process Song Stream Token Agreement](ProcessSongStreamTokenAgreement)
 
+[Get Song Smart Links](GetSongSmartLinks)
+
 [Get Song Genres](GetSongGenres)
 
 [Get Song Genre Count](GetSongGenreCount)
