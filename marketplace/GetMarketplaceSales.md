@@ -54,6 +54,8 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
 | id | string | UUID of the Sale. | Always |
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
 | status | string | Sale status. Valid valid values are: *Started*, *SoldOut* & *Ended*. | Always |
+| pointerPolicyId | string | Policy ID of the pointer token. | Always |
+| pointerAssetName | string | Asset Name (hex-encoded) of the pointer token. | Always |
 | bundlePolicyId | string | Policy ID of the bundle token. | Always |
 | bundleAssetName | string | Asset Name (hex-encoded) of the bundle token. | Always |
 | bundleAmount | int64 | Amount of tokens in one unit of sale. | Always |
@@ -107,6 +109,8 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
         "bundlePolicyId": "3333c8022c24d2014f02236c082105ebceb73c46c45f94eb99136f92",
         "bundleAssetName": "001bc280022c6aa9b521e86f0df5f762c9b908de4d0606a7ce1f0220ae3b22d0",
         "bundleAmount": 1,
+        "pointerPolicyId": "f5cb10641e282c4a18084e51bd717475d6984978b0e32d624b4b1c32",
+        "pointerAssetName": "ca11ab1e01053c4232c1189f00613aa65f3a5bf33fedb92f41ff445e241764e0",
         "costPolicyId": "682fe60c9918842b3323c43b5144bc3d52a23bd2fb81345560d73f63",
         "costAssetName": "4e45574d",
         "costAmount": 10000000,
@@ -148,6 +152,8 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
         "id": "5cd11788-4cc1-4768-b4fa-4c0f519a94c5",
         "createdAt": "2022-05-22T20:46:46.738741",
         "status": "SoldOut",
+        "pointerPolicyId": "f5cb10641e282c4a18084e51bd717475d6984978b0e32d624b4b1c32",
+        "pointerAssetName": "ca11ab1e017fd7696dfe7ac5dd575381eb8b9ae34c6363869db8b4d1ce5e158e",
         "bundlePolicyId": "3333c8022c24d2014f02236c082105ebceb73c46c45f94eb99136f92",
         "bundleAssetName": "0044c280022c6aa9b521e86f0df5f762c9b908de4d0606a7ce1f0220ae3b22d0",
         "bundleAmount": 1,

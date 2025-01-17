@@ -41,6 +41,8 @@ Allows to get a single Marketplace Sale.
 | id | string | UUID of the Sale. | Always |
 | createdAt | string | Date and time when the Song was created (ISO-8601 format). | Always |
 | status | string | Sale status. Valid valid values are: *Started*, *SoldOut* & *Ended*. | Always |
+| pointerPolicyId | string | Policy ID of the pointer token. | Always |
+| pointerAssetName | string | Asset Name (hex-encoded) of the pointer token. | Always |
 | bundlePolicyId | string | Policy ID of the bundle token. | Always |
 | bundleAssetName | string | Asset Name (hex-encoded) of the bundle token. | Always |
 | bundleAmount | int64 | Amount of tokens in one unit of sale. | Always |
@@ -90,6 +92,8 @@ Allows to get a single Marketplace Sale.
     "id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
     "createdAt": "2022-04-22T20:47:55.738918",
     "status": "Started",
+    "pointerPolicyId": "f5cb10641e282c4a18084e51bd717475d6984978b0e32d624b4b1c32",
+    "pointerAssetName": "ca11ab1e01053c4232c1189f00613aa65f3a5bf33fedb92f41ff445e241764e0",
     "bundlePolicyId": "3333c8022c24d2014f02236c082105ebceb73c46c45f94eb99136f92",
     "bundleAssetName": "001bc280022c6aa9b521e86f0df5f762c9b908de4d0606a7ce1f0220ae3b22d0",
     "bundleAmount": 1,
