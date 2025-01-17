@@ -87,6 +87,7 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
 | tokenAgreementUrl | string | Valid URL of song token agreetment document. | Always |
 | assetUrl | string | Valid URL of song asset at `pool.pm` or `cardanoscan.io`. | Always |
 | collaborators | object array | Song collaborator objects (see details bellow). | Always |
+| smartLinks | object array | Song smart-link objects (see details bellow). | Always |
 
 *SongCollaborator Object:*
 
@@ -97,6 +98,13 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
 | pictureUrl | string | Valid URL of the song colaborator picture file. | Only if available |
 | role | string | Role of the song collaborator. | Always |
 
+*SongSmartLink Object:*
+
+| Field |   Type  | Description | Condition |
+| --- | --- | --- | --- |
+| id | string | UUID of the Smart Link. | Always |
+| storeName | string | The store name. | Always |
+| url | string | The smart link URL. | Always |
 
 **Content example**:
 
@@ -145,6 +153,18 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
                  "pictureUrl": "https://www.example.com/janedoe.png",
                  "role": "Lyrics"
               }
+           ],
+           "smartLinks": [
+              {
+                 "id": "8038e46d-c3c2-4197-8f5a-7bf9c2db98f4",
+                 "storeName": "Spotify",
+                 "url": "https://open.spotify.com/album/0MeKAJYCC9DCZnt4Nz6HLV"
+              },
+              {
+                 "id": "80c7c027-d8d5-496f-bdae-b70444c3aa41",
+                 "storeName": "Apple Music",
+                 "url": "https://geo.music.apple.com/us/album/1773721964?app=music&ls=1"
+              }
            ]
         }
     },
@@ -191,7 +211,19 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
                  "pictureUrl": "https://www.example.com/janedoe.png",
                  "role": "Lyrics"
               }
-           ]
+           ],
+           "smartLinks": [
+              {
+                 "id": "4378e46d-c3c2-4197-8f5a-7bf9c2db98f4",
+                 "storeName": "Spotify",
+                 "url": "https://open.spotify.com/album/0kHEXJYCC9DCZnt4Nz6HLV"
+              },
+              {
+                 "id": "aafd4ce4-47fe-4ccd-94b4-4a6952e9a0fd",
+                 "storeName": "Amazon Prime Music",
+                 "url": "https://music.amazon.com/albums/B0DK2JMVL4?ref=dm_ff_amazonmusic.3p"
+              }
+           ]           
         }
     }
 ]
