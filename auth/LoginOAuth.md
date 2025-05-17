@@ -19,7 +19,11 @@ Allows login using an OAuth2 provider. Currently, supported providers are Google
 
 **Path Parameters**: None
 
-**Query Parameters**: None
+**Query Parameters**:
+
+| Parameter |   Type  | Description | Requirement Type |
+| --- | --- | --- | --- |
+| referrer | string | Referral-code or email or the referrer. Used only if a new User. | Optional |
 
 **Headers**:
 

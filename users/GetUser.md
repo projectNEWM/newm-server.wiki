@@ -65,6 +65,7 @@ Allows to get an User.
 | companyLogoUrl | string | Valid URL of company logo image. | Only if available |
 | companyIpRights | boolean | Indicates if the IP rights belong to the company. | Only if available |
 | dspPlanSubscribed | boolean | Indicates if subscribed to the DSP pricing plan. | Always |
+| referralCode | string | User referral-code. | Always |
 
 **Content example**:
 
@@ -83,7 +84,8 @@ Allows to get an User.
     "biography": "John is a leading Pop Music Producer",
     "walletAddress": "addr123456789123456789",
     "email": "john.doe@gmail.com",
-    "dspPlanSubscribed": false
+    "dspPlanSubscribed": false,
+    "referralCode":"ak126jkk95"
 }
 ```
 ## ❌ Error Responses

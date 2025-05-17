@@ -11,7 +11,12 @@ Allows to add new User.
 
 **Path Parameters**: None
 
-**Query Parameters**: None
+
+**Query Parameters**:
+
+| Parameter |   Type  | Description | Requirement Type |
+| --- | --- | --- | --- |
+| referrer | string | Referral-code or email or the referrer.  | Optional |
 
 **Headers**:
 
