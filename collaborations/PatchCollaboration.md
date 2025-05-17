@@ -24,7 +24,7 @@ Allows to update an existing Song Collaboration. This operation is only allowed 
 | Field |   Type  | Description | Requirement Type |
 | --- | --- | --- | --- |
 | email | string | Email of the Collaborator. | Optional |
-| role | string | Collaborator role. | Optional |
+| roles | string array| Collaborator roles. | Optional |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Optional |
 | credited | boolean | Indicates whether or not the Collaboration should be credited to the Collaborator. | Optional |
 | featured | boolean | Indicates whether or this Collaboration is for a featured Collaborator. | Optional |
@@ -34,7 +34,7 @@ Allows to update an existing Song Collaboration. This operation is only allowed 
 ```json
 {
     "email": "john.doe@email.com",
-    "role": "Composer",
+    "roles": ["Artist", "Producer"],
     "royaltyRate": 10.5,
     "credited": true,
     "featured": true

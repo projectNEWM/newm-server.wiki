@@ -48,7 +48,7 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
 | createdAt | string | Date and time when the Collaboration was created (ISO-8601 format). | Always |
 | songId | string | UUID of the underying Song. | Always |
 | email | string | Email of the Collaborator. | Always |
-| role | string | Collaborator role. | Only if available |
+| roles | string array | Collaborator roles. | Always |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Only if available |
 | credited | boolean | Indicates whether or not the Collaboration has been credited to the Collaborator. | Always |
 | featured | boolean | Indicates whether or this Collaboration is for a featured Collaborator. | Always |
@@ -63,7 +63,7 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
         "createdAt": "2022-04-22T20:47:55.738918",
         "songId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "email": "john.doe@email.com",
-        "role": "Composer",
+        "roles": ["Artist", "Producer"],
         "royaltyRate": 10.5,
         "credited": true,
         "featured": false,
@@ -74,7 +74,7 @@ Allows to retrieve Collaborations. This endpoint supports pagination and filteri
         "createdAt": "2022-05-22T20:46:46.738741",
         "songId": "842f5460-76f8-41d8-add9-d043a7a381de",
         "email": "jane.doe@email.com",
-        "role": "Backup Singer",
+        "roles": ["Lead Singer", "Composer"],
         "royaltyRate": 3.1,
         "credited": false,
         "featured": true,

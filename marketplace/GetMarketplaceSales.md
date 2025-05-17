@@ -96,7 +96,7 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
 | id | string | UUID of the song collaborator. | Always |
 | name | string | Stage name of the song collaborator. | Always |
 | pictureUrl | string | Valid URL of the song colaborator picture file. | Only if available |
-| role | string | Role of the song collaborator. | Always |
+| roles | string array | Roles of the song collaborator. | Always |
 
 *SongSmartLink Object:*
 
@@ -145,13 +145,13 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
                  "id": "78d286ee-87eb-4613-2943-78889dab80dd",
                  "name": "John Doe",
                  "pictureUrl": "https://www.example.com/johndoe.png",
-                 "role": "Producer"
+                 "roles": ["Artist", "Producer"]
               },
               {
                  "id": "57d286ee-97eb-3613-5943-44449dab80dd",
                  "name": "Jane Doe",
                  "pictureUrl": "https://www.example.com/janedoe.png",
-                 "role": "Lyrics"
+                 "roles": ["Lyrics"]
               }
            ],
            "smartLinks": [
@@ -203,13 +203,13 @@ Allows to get Marketplace Sales. This endpoint supports pagination and filtering
                  "id": "78d286ee-87eb-4613-2943-78889dab80dd",
                  "name": "John Doe",
                  "pictureUrl": "https://www.example.com/johndoe.png",
-                 "role": "Producer"
+                 "roles": ["Artist", "Producer"]
               },
               {
                  "id": "57d286ee-97eb-3613-5943-44449dab80dd",
                  "name": "Jane Doe",
                  "pictureUrl": "https://www.example.com/janedoe.png",
-                 "role": "Lyrics"
+                 "roles": ["Lyrics"]
               }
            ],
            "smartLinks": [

@@ -24,7 +24,7 @@ Allows to add a new Collaboration. This operation is only allowed when the reque
 | --- | --- | --- | --- |
 | songId | string | UUID of the Song. | Required |
 | email | string | Email of the Collaborator. | Required |
-| role | string | Collaborator role. | Optional |
+| roles | string array | Collaborator roles. | Optional |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Optional |
 | credited | boolean | Indicates whether or this Collaboration shoud be credited to the Collaborator. | Optional |
 | featured | boolean | Indicates whether or this Collaboration is for a featured Collaborator. | Optional |
@@ -37,7 +37,7 @@ Allows to add a new Collaboration. This operation is only allowed when the reque
 {
     "songId": "7bd2862f-8deb-4814-8943-156d9dab80dd",
     "email": "john.doe@email.com",
-    "role": "Composer",
+    "roles": ["Artist", "Producer"],
     "royaltyRate": 10.5,
     "credited": true,
     "featured": true

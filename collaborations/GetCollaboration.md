@@ -38,7 +38,7 @@ Allows to retrive a Collaboration. This operation is only allowed when the reque
 | createdAt | string | Date and time when the Collaboration was created (ISO-8601 format). | Always |
 | songId | string | UUID of the underying Song. | Always |
 | email | string | Email of the Collaborator. | Always |
-| role | string | Collaborator role. | Only if available |
+| roles | string array | Collaborator roles. | Always |
 | royaltyRate | decimal | Percentage of total royalties owned to the Collaborator. | Only if available |
 | credited | boolean | Indicates whether or not the Collaboration has been credited to the Collaborator. | Always |
 | featured | boolean | Indicates whether or this Collaboration is for a featured Collaborator. | Always |
@@ -52,7 +52,7 @@ Allows to retrive a Collaboration. This operation is only allowed when the reque
     "createdAt": "2022-04-22T20:47:55.738918",
     "songId": "842f5460-76f8-41d8-add9-d043a7a381de",
     "email": "john.doe@email.com",
-    "role": "Composer",
+    "roles": ["Artist", "Producer"],
     "royaltyRate": 10.5,
     "credited": true,
     "featured": true,
