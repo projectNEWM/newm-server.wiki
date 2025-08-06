@@ -170,3 +170,10 @@ The NEWM Server REST API consists of the following:
 [Get Marketplace Client Configuration](GetMarketplaceClientConfig)
 
 [Get Mobile Client Configuration](GetMobileClientConfig)
+
+
+## PayPal
+
+[Create Minting & Distribution Order](PayPalCreateMintingDistributionOrder)
+
+[Capture Minting & Distribution Order](PayPalCaptureMintingDistributionOrder)
