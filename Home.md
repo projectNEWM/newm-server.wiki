@@ -136,6 +136,10 @@ The NEWM Server REST API consists of the following:
 
 [Update Wallet Connection](UpdateWalletConnection)
 
+## Multi-Chain NFT Songs
+
+[Get Multi-Chain NFT Songs](GetMultiChainNFTSongs)
+
 ## Marketplace
 
 [Get Marketplace Sale](GetMarketplaceSale)
