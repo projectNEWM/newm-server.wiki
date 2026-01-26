@@ -1,6 +1,6 @@
 # Get Wallet Connections
 
-Allows to retrieve all connections of the requesting User from a Mobile device.
+Retrieve a list of all wallet connections associated with the authenticated user.
 
 
 ## Request
@@ -36,23 +36,36 @@ Allows to retrieve all connections of the requesting User from a Mobile device.
 | --- | --- | --- | --- |
 | id | string | UUID of the Connection. | Always |
 | createdAt | string | Date and time when the Connection was created (ISO-8601 format). | Always |
-| stakeAddress | string | Stake address of the connected wallet. | Always |
+| address| string | The primary/on-chain address of the connected wallet (e.g. `0x...` for EVM, `stake1...` for Cardano) | Always |
+| chain | string | The blockchain network of the connected wallet (`"Ethereum"`, `"Cardano"`, etc.) | Always |
+| name | string | Human-readable / display name for the connection (defaults to `{chain}-{address suffix}`) | Always |
 
 **Content example**:
 
 ```json
-{
-    {
-        "id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
-        "createdAt": "2024-03-17T20:47:55.738918",
-        "stakeAddress": "stake1uyqnx5kzvrqkm437xsqat8defa4je5coyptl1m3hp94xs6t2ngh6c"
-    },
-    {
-        "id": "7bd2862f-8deb-4814-8943-156d9dab80dd",
-        "createdAt": "2024-04-17T19:37:23.147388",
-        "stakeAddress": "stake1qkm437xsqat8deuyqn1m3hp94xs6t2ngh6cx5kzvrfa4je5coyptl"
-    }
-}
+[
+  {
+    "id": "cf6d7b1c-50ca-40ea-8e7b-9b775d33858e",
+    "createdAt": "2026-01-26T08:42:36.104900",
+    "address": "0x89fd6e1e7a737293dc9ecaee118753b7abdf5e37",
+    "chain": "Ethereum",
+    "name": "Ethereum-df5e37"
+  },
+  {
+    "id": "708a41b7-9a46-4f18-9a86-7ae3b5b89c26",
+    "createdAt": "2025-11-15T14:30:22.987654",
+    "address": "stake1uyqnf6kzvrqkm439xsqat8pefa3je5cryptl2m3hp99ws5s2ngh6c",
+    "chain": "Cardano",
+    "name": "Cardano-2ngh6c"
+  },
+  {
+    "id": "fcce1ac8-ab63-46b0-80d6-445b9ad09945",
+    "createdAt": "2026-01-10T09:15:47.123456",
+    "address": "stake1u85exafu4rm58xe5g7rl6fdh0txrvq0x8zq6usp2t5zryfqgj9vaf",
+    "chain": "Cardano",
+    "name": "Cardano-gj9vaf"
+  }
+]
 ```
 
 ## ❌ Error Responses
@@ -74,3 +87,5 @@ Allows to retrieve all connections of the requesting User from a Mobile device.
 [Connect Wallet](ConnectWallet)
 
 [Disconnect Wallet](DisconnectWallet)
+
+[Update Wallet Connection](UpdateWalletConnection)
